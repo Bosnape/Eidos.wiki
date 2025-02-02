@@ -4,3 +4,5 @@
 ## Activities
 1. [[Product Vision]]
 2. [[Product Vision Board]]
+3. Functional Requirements
+4. Domain Model
