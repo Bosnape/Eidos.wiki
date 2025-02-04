@@ -6,7 +6,8 @@
 
 ## Reports
 * Weekly meetings
-    1. Weekly 2:
+    1. Weekly 1  
+    2. [[Weekly 2: 2025-02-04|https://eafit-my.sharepoint.com/:v:/g/personal/pcabrejosm_eafit_edu_co/ERiwsGhkxpRNlTiPoA73raUB54KpfopzFTAbWB8_skmnpQ?e=Exiajt&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D]]
 * Retrospectives
     1. Retrospective 1
     2. Retrospective 2
