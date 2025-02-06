@@ -1,0 +1,32 @@
+## Weekly 1: N/A
+## Weekly 2: 2025-02-04
+### Sofia Flores
+- What work did you complete last week?
+This week I worked on the requirements prioritization, writing the 20 that are mandatory, making them based on the documents, the MoSCoW technique. Redacting them in a way will be easy for us (the developers) in the future to assign roles and permissions.
+
+- Are you facing any problem or issues?
+Yes, actually, it is confusing the number of files I did have to check to do moderately fine on my assignments. I'm not sure on which week we are and what are the right ways to do the tasks. 
+
+- What have you planned for this week?
+To rewrite the requirements based on the Excel file for the first deliverable and to lift the mood of my team so we can finish before the deadline and do the corrections.
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+I worked on finishing the product vision board, more specifically on better defining the characteristics of the product and directing the rest of the sections to the selected target audience. I also worked on the issue of gathering and classifying requirements using the MosCoW technique.
+
+- Are you facing any problem or issues?
+I have not had any problems so far, the only thing that I could highlight is the number of different files that must be consulted for the development of each stage or "task" of the development of the project that is being carried out, that can be a little confusing but by asking other people I have been able to clarify my doubts.
+
+- What have you planned for this week?
+Register the requirements with their respective description and the person responsible and register them in the backlog of our project on GitHub. And, with my work team, develop the template for delivery number 1.
+
+### Pablo Cabrejos
+- What work did you complete last week? 
+I worked on some final details regarding the product vision board and, also, I started working on the domain model.
+
+- Are you facing any problem or issues? 
+I have some doubts when it comes to the scope and technical details of the digital tools that the project must include in order to be feasible; like APIs, among other things. Besides that, everything is taking place progressively.
+
+- What have you planned for this week? Finish the domain model and start working on the deliverable #1.
+
+
