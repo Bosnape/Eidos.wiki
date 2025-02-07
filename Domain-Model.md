@@ -1,4 +1,4 @@
-![Domain Model P1](https://github.com/user-attachments/assets/3fbb3b0b-594d-4371-95d7-511b7330f627)
+![Domain Model P1](https://github.com/user-attachments/assets/84d9776e-3c83-4969-be6b-db0c8fe13d8d)
 
 ## Entities
 * Client: Represents potential clients who use the website and have an account.
