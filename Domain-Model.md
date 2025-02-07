@@ -1,4 +1,4 @@
-![Domain Model P1](https://github.com/user-attachments/assets/01059547-7bf0-46f4-bbde-630baa16d99c)
+![Domain Model P1](https://github.com/user-attachments/assets/3fbb3b0b-594d-4371-95d7-511b7330f627)
 
 ## Entities
 * Client: Represents potential clients who use the website and have an account.
@@ -22,11 +22,11 @@
 * Administrator: Represents individuals who administrate and grant permissions on the Eidos website.
 
 ## Attributes
-* Client: Id, FirstName, LastName, DateOfBirth, Age, Phone, Email, Password (of the account).
+* Client: Id, FirstName, LastName, DateOfBirth, Age, Phone.
 
 * Business: Name, Email, Password (of the account).
 
-* Worker: Id, FirstName, LastName, DateOfBirth, Age, Phone, Email, Password (of the account).
+* Worker: Id, FirstName, LastName, DateOfBirth, Age, Phone.
 
 * Eidos Website: URL.
 
@@ -40,7 +40,7 @@
 
 * Payment: NameOfBusiness, Date, Time, NameOfClient, ServiceDescription, Price.
 
-* Administrator: Name, Email, Password (of the account).
+* Administrator: Name, Username, Email, Password (of the account).
 
 ## Relationships
 * Client-Appointment: 
