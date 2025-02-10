@@ -15,7 +15,7 @@ The Eidos website is a platform designed to give businesses like beauty salons a
 * Sales: Focused on services and products, this section enables businesses to display:
     * High-quality images
     * Detailed descriptions
-    * Information about the price for services and products
+    * Information about the price
 
 * Operations: This section streamlines essential business tasks by including:
     * Employee Management: create staff profiles (including the employees' personal information and their role) and manage work schedules.
@@ -24,7 +24,9 @@ The Eidos website is a platform designed to give businesses like beauty salons a
 
 * *Note: Each of the previous specific elements (logo, pricing information, available working hours, among others) are pieces of information that a business can modify to personalize its web page.*
 
-Additionally, the Eidos website offers a crucial behind-the-scenes feature: data-driven insights. By analyzing appointment trends, peak hours, and customer preferences, the platform provides valuable information that helps businesses make smarter decisions. All with the intention of creating a more engaging customer experience and obtaining a steady flow of clients through strategic actions.
+In addition to its personalization components, the system allows customers to rate their experience and provide feedback after a completed service. This implementation not only gives businesses valuable insights to refine their marketing strategies but also offers customers a direct channel to express their opinions and be heard.
+
+Nearly finishing, the Eidos website also offers a crucial behind-the-scenes feature: data-driven insights. By analyzing appointment trends, peak hours, and customer preferences, the platform presents valuable information that helps businesses make smarter decisions. All with the intention of creating a more engaging customer experience and obtaining a steady flow of clients through strategic actions.
 
 That being said, the Eidos system aims to disrupt the market and redefine the way businesses operate. By enhancing visibility, facilitating operations, and generating long-term customer engagement, the platform is meant to drive sustained growth and maximize revenue potential.
 
