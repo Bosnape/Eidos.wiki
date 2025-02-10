@@ -18,9 +18,9 @@ The Eidos website is a platform designed to give businesses like beauty salons a
     * Information about the price
 
 * Operations: This section streamlines essential business tasks by including:
-    * Employee Management: create staff profiles (including the employees' personal information and their role) and manage work schedules.
-    * Appointment Management: Set available working hours, define service time intervals, and handle appointment arrangements and cancellations.
-    * Offers and Discounts Management: Control discount validity, set promotional details, and customize special offers.
+    * Employee management: Create staff profiles (including the employees' personal information and their role) and manage work schedules.
+    * Appointment management: Set available working hours, define service time intervals, and handle appointment arrangements and cancellations.
+    * Offers and discounts management: Control discount validity, set promotional details, and customize special offers.
 
 * *Note: Each of the previous specific elements (logo, pricing information, available working hours, among others) are pieces of information that a business can modify to personalize its web page.*
 
