@@ -44,11 +44,6 @@ That being said, the Eidos system aims to disrupt the market and redefine the wa
 
 # 2. References
 
-As businesses that regularly do not posses complex processes, barbershops, beauty salons, hairdressers face many challenges 
-CHALLENGES
-
-According to see [4]
-
 [1] Problemas de salones de belleza: ¿Cómo solucionarlos? Flowww.  
 https://www.flowww.com.mx/blog/problemas-de-salones-de-belleza-como-solucionarlos
 
