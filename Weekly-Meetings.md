@@ -39,10 +39,16 @@ I have some doubts when it comes to the scope and technical details of the digit
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
+I worked on classifying the requirements and detailing them according to the template provided by the professor.
+I began working on some sections of the template for submission 1 after dividing the tasks with my teammates.
+I completed Workshop 1, which contained very interesting concepts that I believe can be applied to the project later on.
 
 - Are you facing any problem or issues?
+So far, I haven't encountered many issues, except for a few challenges with some GitHub functionalities. However, these can be resolved with the help of my teammates, artificial intelligence, and internet resources.
 
 - What have you planned for this week?
+I will continue working on the template for submission number one, focusing on my assigned tasks according to the division of work with my team and collaborating with my teammates to complete the tasks that require mandatory joint effort to achieve a successful outcome for the submission.
+Additionally, this week I plan to apply part of the knowledge gained in Workshop 1 to begin the development of our project.
 
 ### Pablo Cabrejos
 - What work did you complete last week? 
