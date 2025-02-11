@@ -49,6 +49,6 @@ I have some doubts when it comes to the scope and technical details of the digit
 
 - Are you facing any problem or issues? 
 
-- What have you planned for this week?  
+- What have you planned for this week?
 
 
