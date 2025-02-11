@@ -29,4 +29,26 @@ I have some doubts when it comes to the scope and technical details of the digit
 
 - What have you planned for this week? Finish the domain model and start working on the deliverable #1.
 
+## Weekly 3: 2025-02-10
+### Sofia Flores
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week?
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week?
+
+### Pablo Cabrejos
+- What work did you complete last week? 
+
+- Are you facing any problem or issues? 
+
+- What have you planned for this week?  
+
 

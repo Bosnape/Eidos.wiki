@@ -44,6 +44,23 @@ That being said, the Eidos system aims to disrupt the market and redefine the wa
 
 # 2. References
 
+As businesses that regularly do not posses complex processes, barbershops, beauty salons, hairdressers face many challenges 
+CHALLENGES
+
+According to see [4]
+
+[1] Problemas de salones de belleza: ¿Cómo solucionarlos? Flowww.  
+https://www.flowww.com.mx/blog/problemas-de-salones-de-belleza-como-solucionarlos
+
+[2] 5 Problemas que tienen las barberías consolidadas. AgendaPro Blog.  
+https://agendapro.com/blog/problemas-que-tienen-las-barberias-consolidadas/
+
+[3] ¿Problemas para gestionar citas en tu barbería o peluquería? Conoce los 5 errores más comunes?. iDiari.  
+https://idiari.com/blog/Problemas-para-gestionar-citas-en-tu-barberia-o-peluquer%C3%ADa-Conoce-los-5-errores-mas-comunes
+
+[4] Gestión administrativa en las barberías del barrio la Rosita de la ciudad de Villavicencio. Análisis sistemático de literatura. Universidad Cooperativa de Colombia.  
+https://repository.ucc.edu.co/server/api/core/bitstreams/658cd7af-1b13-4266-8442-c8609e6558fa/content
+
 # 3. Specific requirements
 
 ## 3.1. External interfaces
