@@ -52,9 +52,9 @@ Additionally, this week I plan to apply part of the knowledge gained in Workshop
 
 ### Pablo Cabrejos
 - What work did you complete last week? 
+I did some final adjustments to the domain model and finished the purpose and scope of the first deliverable. Also, I filtered some requirements based on their impact and importance to the project.
 
 - Are you facing any problem or issues? 
+Kind of. I have doubts about the external interfaces and the extent of their functionalities, and because of that, it is taking me more time than expected.
 
-- What have you planned for this week?
-
-
+- What have you planned for this week? Finish my part of the deliverable: external interfaces and functions. Moreover, I have planned to start developing the demo of our project along with my teammates.
