@@ -22,7 +22,7 @@ The Eidos website is a platform designed to give businesses like beauty salons a
     * Appointment management: Set available working hours, define service time intervals, and handle appointment arrangements and cancellations.
     * Offers and discounts management: Control discount validity, set promotional details, and customize special offers.
 
-* *Note: Each of the previous specific elements (logo, pricing information, available working hours, among others) are pieces of information that a business can modify to personalize its web page.*
+* *Note: Each of the previous specific elements (logo, pricing information, available working hours, among others) are pieces of information that a business can modify to personalize its web page*
 
 In addition to its personalization components, the system allows customers to rate their experience and provide feedback after a completed service. This implementation not only gives businesses valuable insights to refine their marketing strategies but also offers customers a direct channel to express their opinions and be heard.
 
