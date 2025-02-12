@@ -40,6 +40,34 @@ That being said, the Eidos system aims to disrupt the market and redefine the wa
 
 ### 1.3.4. Limitations
 
+#### a) Regulatory Policies:
+The platform must adhere to Colombian data protection regulations (Law 1581 of 2012) regarding the storage and processing of personal data from both businesses and customers. Additionally, any promotional activities involving digital coupons and loyalty rewards must comply with applicable consumer protection laws.
+#### b) Hardware Limitations:
+The platform should be optimized to function on devices with low processing power, limited memory, and storage capacities, ensuring smooth operation on budget smartphones, tablets, and desktops.
+#### c) Interfaces to Other Applications:
+Integration with external services, such as social media platforms for linking profiles and third-party analytics tools, is required. Compliance with API standards and security protocols of these services is necessary.
+#### d) Parallel Operation:
+The system must support concurrent user sessions, allowing multiple customers to book, cancel, or modify appointments simultaneously while businesses manage staff schedules and monitor analytics without performance degradation.
+#### e) Audit Functions:
+The platform must maintain logs for critical user actions, including account creation, appointment scheduling, cancellations, coupon redemptions, and changes to loyalty rewards points. This ensures traceability and transparency in platform operations.
+#### f) Control Functions:
+User access must be controlled through secure log-in and sign-up mechanisms. Role-based access should differentiate between customer, staff, and business owner functionalities. Data encryption should be employed for sensitive information.
+#### g) Signal Handshake Protocols:
+The platform should use secure communication protocols such as HTTPS for all data exchanges between clients and servers, ensuring encryption and protection against potential cyber threats.
+#### h) Quality Requirements:
+•	The platform must maintain an uptime of at least 95% over a 12-month period.
+
+•	Loading times for primary functions, such as appointment booking and schedule display, should not exceed 2 seconds for 95% of user interactions.
+
+•	Notifications (confirmation, reminders) must be sent within 5 seconds of triggering events.
+#### i) Criticality of the Application:
+Given its role in managing key business operations, the application is mission-critical for barbershops and salons that rely on it for client management, performance analytics, and appointment scheduling.
+#### j) Safety and Security Considerations:
+Data protection measures must be in place to secure customer reviews, loyalty program data, and business profile information. The platform should also include measures to prevent unauthorized access and protect against data breaches.
+#### k) Physical/Mental Considerations:
+The user interface must prioritize simplicity and ease of use for business owners with varying levels of technical expertise. Features such as drag-and-drop scheduling and intuitive calendar views should be emphasized to enhance user experience.
+
+
 ## 1.4. Definitions
 
 # 2. References
@@ -68,7 +96,90 @@ https://repository.ucc.edu.co/server/api/core/bitstreams/658cd7af-1b13-4266-8442
 
 ## 3.5. Logical database requirements
 
+### Data Types and Entities
+The database must store and manage essential entities for system functionality:
+
+•	Client: Represents individuals scheduling appointments. Key attributes include Id, FirstName, LastName, DateOfBirth, Age, and Phone.
+
+•	Business: Represents service providers using the platform. The primary attribute is Name.
+
+•	Worker: Represents employees of a business. Attributes include Id, FirstName, LastName, DateOfBirth, Age, and Phone.
+
+•	Appointment: Represents bookings linking clients, workers, and services. Key attributes include NameOfClient, Date, Time, Location, Service, and NameOfWorker.
+
+### Data Relationships
+To ensure proper data organization and functional processes, the following relationships must be defined:
+
+•	Client-Appointment Relationship: A client can schedule multiple appointments, and each appointment belongs to a single client (1:N).
+
+•	Appointment-Worker Relationship: A worker can handle multiple appointments; each appointment is associated with one worker (1:N).
+
+•	Business-Worker Relationship:A business can employ multiple workers, and each worker is associated with only one business (1:N).
+
+•	Business-Appointment Relationship: A business manages multiple appointments, and each appointment belongs to a single business (1:N).
+
+### Frequency of Use
+Different types of data will be accessed with varying frequencies:
+
+•	Client Data: Frequently accessed and modified when clients schedule or cancel appointments.
+
+•	Appointment Data: Continuously accessed by both clients and businesses for scheduling, rescheduling, and tracking purposes.
+
+•	Business and Worker Data: Occasionally accessed for updates or changes by business administrators.
+
+### Accessing Capabilities
+To ensure secure and appropriate access to data, the following permissions will be defined:
+
+•	Clients: Authorized to create, view, and cancel appointments, as well as update personal information.
+
+•	Businesses: Authorized to manage workers, register new appointments, and view business analytics.
+
+•	Workers: Authorized to view assigned appointments and receive notifications.
+
+•	Administrators: Authorized to maintain database integrity and resolve system issues.
+
+### Integrity Constraints
+To maintain the accuracy and consistency of data, the following constraints will be enforced:
+
+•	Appointment.Date + Time + WorkerId: Unique combination constraint to prevent appointment conflicts.
+
+•	Client.Phone: Required and validated to avoid duplicate entries.
+
+•	Business.Name: Unique constraint to avoid duplicate records.
+
+•	Worker.DateOfBirth: Required and validated as a valid date format.
+
+•	Referential integrity between entities will be enforced through ForeignKey constraints.
+
+### Data Retention Requirements
+Data retention policies must comply with operational and security needs:
+
+•	Appointment History: Retained for a minimum period of three years.
+
+•	Worker Information: Retained indefinitely unless specifically deleted by the business.
+
+•	Client Data: Retained until account deletion by the client.
+
+•	Business Information: Stored until the business account is closed.
+
+
 ## 3.6. Design constraints
+
+### 1.	Platform Limitation:
+The system shall be developed exclusively as a web application optimized for desktop PCs. This constraint limits the design to desktop browsers, and mobile or tablet compatibility will not be supported in this MVP.
+
+### 2.	Online Data Repository:
+The system shall maintain all critical data such as business profiles, client information, appointment details, and worker records in a secure online repository. This repository must adhere to secure storage standards and comply with applicable data protection regulations.
+
+### 3.	MVP and Pilot Project Scope:
+The system shall be built as a Minimum Viable Product (MVP) for a small-scale pilot. Consequently, only core functionalities (user authentication, appointment booking and cancellation, business profile creation, and basic service catalog management) will be implemented. Additional features (advanced analytics, mobile responsiveness, extensive third-party integrations) are explicitly excluded from the initial release.
+
+### 4.	Regulatory Compliance:
+The system design shall comply with external regulatory requirements, such as Colombia’s Statutory Law 1581 of 2012 regarding data protection, as well as standards for secure data transmission. These requirements impose fixed constraints on the security, privacy, and data management aspects of the design.
+
+### 5.	Resource and Time Constraints:
+Given the limitations inherent in a university project, the design is constrained by available resources, including time, budget, and technical capabilities. As a result, the solution will employ readily available, cost-effective technologies and avoid high-complexity features that require extensive development or computational resources.
+
 
 # 4. Video
 
