@@ -35,8 +35,20 @@ That being said, the Eidos system aims to disrupt the market and redefine the wa
 ### 1.3.1. Product perspective
 
 ### 1.3.2. Product functions
+Eidos' main function is to help businesses like beauty salons create a personalized digital space with a custom web page. The platform enables businesses to manage their identity, sales, and operations easily.  
+
+Eidos has many functions as a website that aims for businesses to grow and improve the quality of their customer services. The primary functions will be:  
+
+1. To help businesses manage their identity, allowing customization of their page. They can upload the logo, add social media links, and display information such as direction, contact number, mission, vision, and the about section.  
+
+2. To manage the time availability of their workers, allowing customers to schedule an appointment.  
+
+3. To improve customer experience by asking customers for feedback and allowing them to rate the services while offering discounts. 
 
 ### 1.3.3. User characteristics
+Our target group is businesses, especially beauty salons that are looking to enhance their digital presence and optimize their logistics operations. Our platform users are supposed to know basic tech skills, like how to navigate a website, manage simple settings, and follow simple instructions. The platform will be accessible for a wide range of small business owners and managers, even those with limited technical experience. Eidos is being designed to be intuitive and easy to use, so everyone can access this kind of technological tool. 
+
+ 
 
 ### 1.3.4. Limitations
 
@@ -91,6 +103,19 @@ https://repository.ucc.edu.co/server/api/core/bitstreams/658cd7af-1b13-4266-8442
 ## 3.2. Functions
 
 ## 3.3. Usability requirements
+UR1: The web app shall have a harmonious visual structure across the pages, using the same style, color palette, and design components to ensure a comfortable user experience.   
+
+UR2: The web app shall allow businesses to easily update their contact information, such as phone, social media links, and address, from the business profile section in less than one minute.   
+
+UR3: The web app shall ensure that all forms (e.g., registration, employee profile creation, and service listings) have clear labels and instructions, reducing user errors during input.   
+
+UR4: The web app should display confirmation messages or notifications when actions are successfully completed (booking confirmed, profile updated, appointment canceled), ensuring users that their actions have been processed.   
+
+UR5: The web app shall load in three seconds on any device with a stable internet connection for fast accessibility.   
+
+UR6: The web app should handle errors by displaying clear and informative error messages.   
+
+ 
 
 ## 3.4. Performance requirements
 
