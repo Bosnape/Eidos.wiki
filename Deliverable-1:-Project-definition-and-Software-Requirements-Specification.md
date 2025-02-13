@@ -119,6 +119,13 @@ UR6: The web app should handle errors by displaying clear and informative error 
 
 ## 3.4. Performance requirements
 
+PR01: The web app shall load the business profile page within 5 seconds after login, securing a fast Access to business details.
+
+PR02: The web app shall sabe changes to a business profile within 3 seconds under normal conditions. 
+
+PR03: The web app should process appointment bookings or cancellations within 5 seconds, ensuring smooth customer interactions.
+
+PR04: The web app should support up to 5 simultaneous users without performance issues, ensuring a smooth experience during regular usage.
 ## 3.5. Logical database requirements
 
 ### Data Types and Entities
