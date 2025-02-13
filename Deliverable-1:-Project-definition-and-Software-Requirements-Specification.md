@@ -212,7 +212,7 @@ The system design shall comply with external regulatory requirements, such as Co
 ### 5.	Resource and Time Constraints:
 Given the limitations inherent in a university project, the design is constrained by available resources, including time, budget, and technical capabilities. As a result, the solution will employ readily available, cost-effective technologies and avoid high-complexity features that require extensive development or computational resources.
 
-
 # 4. Video
 
 # 5. Project management
+[GitHub Repository](https://github.com/Bosnape/Eidos)
