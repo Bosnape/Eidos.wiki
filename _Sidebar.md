@@ -13,3 +13,4 @@
 2. [[Product Vision Board]]
 3. [[Functional Requirements]]
 4. [[Domain Model]]
+5. [[Elevator Pitch]]
