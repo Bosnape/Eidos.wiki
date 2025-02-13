@@ -7,4 +7,4 @@ Right now, we are building this web app from the ground up, defining every featu
 
 So, why Eidos? Because unlike costly third-party solutions or generic booking apps, Eidos empowers businesses to create their own personalized online space without coding or complexity. It’s their digital front door, built on their terms.
 
-The future of barbershops and salons is digital, and Eidos is here to open that door
+The future of barbershops and salons is digital, and Eidos is here to open that door.
