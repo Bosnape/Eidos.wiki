@@ -31,11 +31,11 @@ I have some doubts when it comes to the scope and technical details of the digit
 
 ## Weekly 3: 2025-02-10
 ### Sofia Flores
-- What work did you complete last week?
+- What work did you complete last week? I worked on the product functions, user characteristics, usability requirements and the performance requirements for the first deliverable. 
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? Not really, compared to last week I have not had so many doubts. I am still thinking about performance requirements and timing. Because of the functional requirements fixes, I am not sure if the structure of the performance requirements is correct.
 
-- What have you planned for this week?
+- What have you planned for this week? I´m planning on organizing the assigments of the week on Planner. I also going to practice the pitch for the presentation and finishing details for the deliverable. Start working on the web app development. 
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
