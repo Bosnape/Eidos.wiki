@@ -15,11 +15,11 @@
 | **S** | **US-12.** As an administrator, I want to manage user roles and permissions. | Ensures access control and security within the platform. | 
 | **S** | **US-13.** As a user, I want the platform to be mobile-friendly. | Guarantees accessibility across different devices. |
 | **S** | **US-14.** As a customer, I want to leave reviews and rate services. | Builds business credibility and helps users make informed decisions. |
-| **S** | **US-15.** As a business, I want to integrate my profile with social media platforms. | Enhances online presence and attracts more customers. |
+| **W** | **US-15.** As a business, I want to integrate my profile with social media platforms. | Enhances online presence and attracts more customers. |
 | **C** | **US-16.** As a business, I want an "About Us" section to share my story and values. | Personalizes business profiles and improves customer engagement. |
-| **S** | **US-17.** As a business, I want an interactive appointment calendar. | Simplifies appointment management and improves usability. |
+| **W** | **US-17.** As a business, I want an interactive appointment calendar. | Simplifies appointment management and improves usability. |
 | **C** | **US-18.** As a business, I want to showcase images of my work. | Increases customer trust and helps businesses attract clients. |
-| **C** | **US-19.** As a business, I want to promote coupons and discounts for customers. | Encourages customer acquisition and retention. |
+| **W** | **US-19.** As a business, I want to promote coupons and discounts for customers. | Encourages customer acquisition and retention. |
 | **C** | **US-20.** As a customer, I want to pay online when booking a service. | Adds convenience and reduces appointment cancellations. |
 
 ## Structured Specification of Requirements
