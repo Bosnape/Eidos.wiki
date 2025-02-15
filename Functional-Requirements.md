@@ -33,15 +33,15 @@
 
 * **FR05.** The system should provide businesses with the ability to manage employee schedules.
 
-* **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with detailed descriptions.
+* **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with descriptions that include the name, pricing, and details about their content.
 
-* **FR07.** The Eidos application shall provide businesses with the ability to display contact information, including address, phone, email, among others.
+* **FR07.** The Eidos application shall provide businesses with the ability to display contact information, including address, phone number, and email, with the option to add more fields.
 
 * **FR08.** The web application shall provide users with the ability to search for services, products, and businesses by keyword.
 
 * **FR09.** If the user is logged in, then the Eidos application shall provide the user with the ability to book service appointments. 
 
-* **FR10.** The web application should present a user-friendly calendar interface for displaying available time slots for appointments.  
+* **FR10.** The web application should feature a calendar interface displaying available date and time slots for users to schedule appointments.
 
 * **FR11.** If the user is logged in, then the Eidos application shall provide the user with the ability to cancel existing appointments.
 
@@ -51,7 +51,7 @@
 
 * **FR14.** The web application should provide users with the ability to view past service bookings.
 
-* **FR15.** After a completed service, the Eidos application should provide customers with the ability to rate their experience. 
+* **FR15.** After completing a service, the Eidos application should provide customers with the ability to rate their experience using a predefined rating system, such as a star rating or numerical scale.
 
 * **FR16.** The Eidos application could provide businesses with the ability to create and distribute digital coupons for promotional offers.  
 
