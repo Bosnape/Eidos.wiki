@@ -23,29 +23,29 @@
 | **C** | **US-20.** As a customer, I want to pay online when booking a service. | Adds convenience and reduces appointment cancellations. |
 
 ## Structured Specification of Requirements
-* **FR01.** The web application shall provide users with the ability to securely log into their account using registered credentials. 
+* **FR01.** The web application shall provide users with the ability to securely log into their account using registered credentials.
 
 * **FR02.** The web application shall provide users with the ability to securely create an account.
 
-* **FR03.** The Eidos application shall provide businesses with the ability to personalize a webpage using a predetermined template that contains essential elements, like a sales section.
+* **FR03.** The Eidos application shall provide the business manager(s) with the ability to personalize a webpage containing different elements outlined in other functional requirements.
 
 * **FR04.** The system should provide businesses with the ability to create staff profiles containing names and roles.
 
-* **FR05.** The system should provide businesses with the ability to manage employee schedules. 
+* **FR05.** The system should provide businesses with the ability to manage employee schedules.
 
-* **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with detailed descriptions. 
+* **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with detailed descriptions.
 
-* **FR07.** The Eidos application shall display contact information (including address, phone, and email) in a specific section of the business' webpage. 
+* **FR07.** The Eidos application shall provide businesses with the ability to display contact information, including address, phone, email, among others.
 
-* **FR08.** The web application shall provide users with the ability to search for services, products, and businesses by keyword. 
+* **FR08.** The web application shall provide users with the ability to search for services, products, and businesses by keyword.
 
-* **FR09.** If the user is logged in, then the Eidos application shall provide users with the ability to book service appointments. 
+* **FR09.** If the user is logged in, then the Eidos application shall provide the user with the ability to book service appointments. 
 
-* **FR10** The web application should present a user-friendly calendar interface for displaying available time slots for appointments.  
+* **FR10.** The web application should present a user-friendly calendar interface for displaying available time slots for appointments.  
 
-* **FR11.** If the user is logged in, then the Eidos application shall provide users with the ability to cancel existing appointments.
+* **FR11.** If the user is logged in, then the Eidos application shall provide the user with the ability to cancel existing appointments.
 
-* **FR12.** After an appointment is successfully scheduled, the system should send automatically to the user a confirmation email.  
+* **FR12.** After an appointment is successfully scheduled, the system should automatically send to the user a confirmation email.  
 
 * **FR13.** The Eidos application could generate insights about appointment trends, peak hours, and customer preferences.
 
@@ -57,10 +57,10 @@
 
 * **FR17.** During the booking process, the Eidos application could provide customers with the ability to apply digital coupons.
 
-* **FR18.** The web application could provide businesses with the ability to put information about their story, values, and team details. 
+* **FR18.** The web application could provide businesses with the ability to put additional information about their story, values, and team details. 
 
-* **FR19.** The web application should provide businesses with the ability to link their profiles to platforms like Instagram and Facebook. 
+* **FR19.** The web application should provide businesses with the ability to link their profiles to social platforms like Instagram and Facebook. 
 
-* **FR20.** If the appointment date is approaching, then the Eidos application should automatically send to the user an email as a form of reminder.  
+* **FR20.** If the appointment date is approaching, then the Eidos application should automatically send to the user an email as a form of reminder. 
 
-* **FR21** The Eidos application could provide businesses with the ability to showcase images of previous work.
+* **FR21.** The Eidos application could provide businesses with the ability to showcase images of previous work.
