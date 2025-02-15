@@ -33,7 +33,7 @@
 
 * **FR05.** The system should provide businesses with the ability to manage employee schedules.
 
-* **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with descriptions that include the name, pricing, and details about their content.
+* **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with descriptions that include a reference image, name, pricing, and details about their content.
 
 * **FR07.** The Eidos application shall provide businesses with the ability to display contact information, including address, phone number, and email, with the option to add more fields.
 
