@@ -172,7 +172,7 @@ The user interface must prioritize simplicity and ease of use for business owner
 
 ## 1.4. Definitions
 
-#### Authentication: - The process of verifying the identity of a user through credentials like usernames and passwords.
+**Authentication:** The process of verifying the identity of a user through credentials like usernames and passwords.
 
 #### Business ID:
 A unique identifier for each business registered in the Eidos system.
