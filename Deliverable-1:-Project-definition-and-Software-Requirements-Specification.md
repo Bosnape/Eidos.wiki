@@ -224,67 +224,67 @@ The Business Performance Analytics system provides businesses with actionable in
 
 * **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with descriptions that include a reference image, name, pricing, and details about their content.
 
-    *Validation criterion: System must display changes in real time.*
+    *Validation criterion: Businesses can add products/services with images, name, price, and description.*
 
 * **FR07.** The Eidos application shall provide businesses with the ability to display contact information, including address, phone number, and email, with the option to add more fields.
 
-    *Validation criterion:
+    *Validation criterion: Businesses can input contact details (address, phone, email).*
 
 * **FR08.** The web application shall provide users with the ability to search for services, products, and businesses by keyword.
 
-    *Validation criterion:
+    *Validation criterion: Users should be able to search by keywords and get relevant results.*
 
 * **FR09.** If the user is logged in, then the Eidos application shall provide the user with the ability to book service appointments. 
 
-    *Validation criterion:
+    *Validation criterion: Booking confirmation should be displayed instantly.*
 
 * **FR10.** The web application should feature a calendar interface displaying available date and time slots for users to schedule appointments.
 
-    *Validation criterion:
+    *Validation criterion: Available appointment slots should be visible in a calendar view.*
 
 * **FR11.** If the user is logged in, then the Eidos application shall provide the user with the ability to cancel existing appointments.
 
-    *Validation criterion:
+    *Validation criterion: System should confirm cancellation and reflect the freed-up slot.*
 
 * **FR12.** After an appointment is successfully scheduled, the system should automatically send to the user a confirmation email.  
 
-    *Validation criterion:
+    *Validation criterion: Confirmation email should be received within a short time frame (for example 5 minutes).*
 
 * **FR13.** The Eidos application could generate insights about appointment trends, peak hours, and customer preferences.
 
-    *Validation criterion:
+    *Validation criterion: Business owners can access insights via dashboard.*
 
 * **FR14.** The web application should provide users with the ability to view past service bookings.
 
-    *Validation criterion:
+    *Validation criterion: Logged-in users should be able to see a history of their previous appointments.*
 
 * **FR15.** After completing a service, the Eidos application should provide customers with the ability to rate their experience using a predefined rating system, such as a star rating or numerical scale.
 
-    *Validation criterion:
+    *Validation criterion: Ratings should be stored and visible to businesses.*
 
 * **FR16.** The Eidos application could provide businesses with the ability to create and distribute digital coupons for promotional offers.  
 
-    *Validation criterion:
+    *Validation criterion: Businesses can create promotional coupons with discount percentage, expiration date, and usage limit.*
 
 * **FR17.** During the booking process, the Eidos application could provide customers with the ability to apply digital coupons.
 
-    *Validation criterion:
+    *Validation criterion: Discounted price should be clearly shown before confirmation.*
 
 * **FR18.** The web application could provide businesses with the ability to put additional information about their story, values, and team details. 
 
-    *Validation criterion:
+    *Validation criterion: Changes should be reflected on the business's profile.*
 
 * **FR19.** The web application should provide businesses with the ability to link their profiles to social platforms like Instagram and Facebook. 
 
-    *Validation criterion:
+    *Validation criterion: System should display clickable icons linking to provided URLs.*
 
 * **FR20.** If the appointment date is approaching, then the Eidos application should automatically send to the user an email as a form of reminder. 
 
-    *Validation criterion:
+    *Validation criterion: System sends an automatic reminder email a specified time before the scheduled appointment (for example 24 hours before the appointment).*
 
 * **FR21.** The Eidos application could provide businesses with the ability to showcase images of previous work.
 
-    *Validation criterion:
+    *Validation criterion: Businesses can upload images of past projects or services.*
 
 ## 3.3. Usability requirements
 * **UR01.** The web app shall have a harmonious visual structure across the pages, using the same style, color palette, and design components to ensure a comfortable user experience.   
@@ -310,71 +310,17 @@ The Business Performance Analytics system provides businesses with actionable in
 
 ## 3.5. Logical database requirements
 
-### Data Types and Entities
-The database must store and manage essential entities for system functionality:
+* **LDR01 (FR01, FR02).** The database will store user account information, including unique IDs, encrypted passwords, email addresses, and account creation dates, ensuring secure storage and easy access for authentication.
 
-* Client: Represents individuals scheduling appointments. Key attributes include Id, FirstName, LastName, DateOfBirth, Age, and Phone.
+* **LDR02 (FR04, FR05).** The database will manage employee data with attributes such as name, role, and business ID. It will also store work schedules with dates, time slots, and assigned employees.
 
-* Business: Represents service providers using the platform. The primary attribute is Name.
+* **LDR03 (FR06, FR07).** The database will contain business information, such as name, contact details (address, phone, email), and product and service details with descriptions, prices, and images.
 
-* Worker: Represents employees of a business. Attributes include Id, FirstName, LastName, DateOfBirth, Age, and Phone.
+* **LDR04 (FR09, FR10, FR11, FR20).** The database will handle appointment data, including user ID, business ID, service details, date, time, and status (booked, canceled). It will allow sending reminders and confirmations.
 
-* Appointment: Represents bookings linking clients, workers, and services. Key attributes include NameOfClient, Date, Time, Location, Service, and NameOfWorker.
+* **LDR05 (FR13, FR15).** The database could store customer feedback, such as ratings and reviews, and appointment records to analyze trends, peak hours, and customer preferences.
 
-### Data Relationships
-To ensure proper data organization and functional processes, the following relationships must be defined:
-
-* Client-Appointment Relationship: A client can schedule multiple appointments, and each appointment belongs to a single client (1:N).
-
-* Appointment-Worker Relationship: A worker can handle multiple appointments; each appointment is associated with one worker (1:N).
-
-* Business-Worker Relationship:A business can employ multiple workers, and each worker is associated with only one business (1:N).
-
-* Business-Appointment Relationship: A business manages multiple appointments, and each appointment belongs to a single business (1:N).
-
-### Frequency of Use
-Different types of data will be accessed with varying frequencies:
-
-* Client Data: Frequently accessed and modified when clients schedule or cancel appointments.
-
-* Appointment Data: Continuously accessed by both clients and businesses for scheduling, rescheduling, and tracking purposes.
-
-* Business and Worker Data: Occasionally accessed for updates or changes by business administrators.
-
-### Accessing Capabilities
-To ensure secure and appropriate access to data, the following permissions will be defined:
-
-* Clients: Authorized to create, view, and cancel appointments, as well as update personal information.
-
-* Businesses: Authorized to manage workers, register new appointments, and view business analytics.
-
-* Workers: Authorized to view assigned appointments and receive notifications.
-
-* Administrators: Authorized to maintain database integrity and resolve system issues.
-
-### Integrity Constraints
-To maintain the accuracy and consistency of data, the following constraints will be enforced:
-
-* Appointment.Date + Time + WorkerId: Unique combination constraint to prevent appointment conflicts.
-
-* Client.Phone: Required and validated to avoid duplicate entries.
-
-* Business.Name: Unique constraint to avoid duplicate records.
-
-* Worker.DateOfBirth: Required and validated as a valid date format.
-
-* Referential integrity between entities will be enforced through ForeignKey constraints.
-
-### Data Retention Requirements
-Data retention policies must comply with operational and security needs:
-
-* Appointment History: Retained for a minimum period of three years.
-
-* Worker Information: Retained indefinitely unless specifically deleted by the business.
-
-* Client Data: Retained until account deletion by the client.
-
-* Business Information: Stored until the business account is closed.
+* **LDR06 (FR16, FR17, FR18, FR21).** The database could support promotional campaigns by storing digital coupons with discount details, expiration dates, and usage history. It will also store additional business content such as story, values, team details, and images of previous work.
 
 ## 3.6. Design constraints
 
