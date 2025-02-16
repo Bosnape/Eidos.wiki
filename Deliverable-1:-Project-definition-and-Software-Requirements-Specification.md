@@ -204,45 +204,87 @@ The Business Performance Analytics system provides businesses with actionable in
 ## 3.2. Functions
 * **FR01.** The web application shall provide users with the ability to securely log into their account using registered credentials.
 
+    *Validation criterion: Successful login requires a valid email and password combination with encryption for stored data.*
+
 * **FR02.** The web application shall provide users with the ability to securely create an account.
 
-* **FR03.** The Eidos application shall provide the business manager(s) with the ability to personalize a webpage containing different elements outlined in other functional requirements.
+    *Validation criterion: Users must provide a unique email and password that meets security standards.*
+
+* **FR03.** The Eidos application shall provide the business manager(s) with the ability to personalize a webpage containing different elements outlined in other functional requirements. 
+
+    *Validation criterion: The system saves and reflects changes immediately on the business page.*
 
 * **FR04.** The system should provide businesses with the ability to create staff profiles containing names and roles.
 
+    *Validation criterion: Staff details should be editable and deletable.*
+
 * **FR05.** The system should provide businesses with the ability to manage employee schedules.
+
+    *Validation criterion: Businesses can set employee working hours.*
 
 * **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with descriptions that include a reference image, name, pricing, and details about their content.
 
+    *Validation criterion: System must display changes in real time.*
+
 * **FR07.** The Eidos application shall provide businesses with the ability to display contact information, including address, phone number, and email, with the option to add more fields.
+
+    *Validation criterion:
 
 * **FR08.** The web application shall provide users with the ability to search for services, products, and businesses by keyword.
 
+    *Validation criterion:
+
 * **FR09.** If the user is logged in, then the Eidos application shall provide the user with the ability to book service appointments. 
+
+    *Validation criterion:
 
 * **FR10.** The web application should feature a calendar interface displaying available date and time slots for users to schedule appointments.
 
+    *Validation criterion:
+
 * **FR11.** If the user is logged in, then the Eidos application shall provide the user with the ability to cancel existing appointments.
+
+    *Validation criterion:
 
 * **FR12.** After an appointment is successfully scheduled, the system should automatically send to the user a confirmation email.  
 
+    *Validation criterion:
+
 * **FR13.** The Eidos application could generate insights about appointment trends, peak hours, and customer preferences.
+
+    *Validation criterion:
 
 * **FR14.** The web application should provide users with the ability to view past service bookings.
 
+    *Validation criterion:
+
 * **FR15.** After completing a service, the Eidos application should provide customers with the ability to rate their experience using a predefined rating system, such as a star rating or numerical scale.
+
+    *Validation criterion:
 
 * **FR16.** The Eidos application could provide businesses with the ability to create and distribute digital coupons for promotional offers.  
 
+    *Validation criterion:
+
 * **FR17.** During the booking process, the Eidos application could provide customers with the ability to apply digital coupons.
+
+    *Validation criterion:
 
 * **FR18.** The web application could provide businesses with the ability to put additional information about their story, values, and team details. 
 
+    *Validation criterion:
+
 * **FR19.** The web application should provide businesses with the ability to link their profiles to social platforms like Instagram and Facebook. 
+
+    *Validation criterion:
 
 * **FR20.** If the appointment date is approaching, then the Eidos application should automatically send to the user an email as a form of reminder. 
 
+    *Validation criterion:
+
 * **FR21.** The Eidos application could provide businesses with the ability to showcase images of previous work.
+
+    *Validation criterion:
 
 ## 3.3. Usability requirements
 * **UR01.** The web app shall have a harmonious visual structure across the pages, using the same style, color palette, and design components to ensure a comfortable user experience.   
