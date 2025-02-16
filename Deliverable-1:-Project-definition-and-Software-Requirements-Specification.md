@@ -33,6 +33,89 @@ That being said, the Eidos system aims to disrupt the market and redefine the wa
 ## 1.3. Product Overview 
 
 ### 1.3.1. Product perspective
+The Eidos platform is an independent software system designed to operate as a central tool for beauty salons and barbershops, empowering them to grow their business by enhancing their visibility, automating operations, and increasing customer engagement. While Eidos functions as a standalone system, it interacts with external systems, user devices, and communication networks to provide its services effectively.
+
+The following subsections describe how Eidos integrates and operates within its environment:
+
+a) System Interfaces
+
+Eidos connects with several external systems to provide a seamless experience:
+
+* Email APIs: For sending automated confirmations, reminders, and promotional notifications.
+
+* Third-Party Appointment Scheduling Services: Integrates with third-party scheduling platforms such as Calendly, enabling businesses to provide appointment booking options for their customers.
+
+* Social Media Platforms: Integrates with platforms like Instagram and Facebook to allow businesses to showcase their identity and increase visibility.
+
+* Analytics Services: Interfaces with tools like Google Analytics to provide insights into user behavior and platform performance.
+
+b) User Interfaces
+
+Eidos offers user-friendly interfaces:
+
+* Business Dashboard: Allows businesses to manage appointments, employees, sales, and branding elements.
+
+* Customer Webpages: Displays a professional, branded website for customers to explore services, make appointments, and view promotions.
+
+* Interactive Calendars: Provides both businesses and customers with a clear and intuitive booking system.
+
+* Customer Feedback Interface: Offers the opportunity for customers to leave ratings and reviews after a completed service.
+
+c) Hardware Interfaces
+
+Eidos operates on standard web-enabled devices:
+
+* Desktop and Laptops: For business administrators to manage their operations.
+
+* Mobile Devices: Optimized for customers to explore the business webpage, book appointments, and leave feedback on the go.
+
+d) Software Interfaces
+
+The platform integrates with the following software systems:
+
+* Web Browsers: Compatible with popular browsers like Chrome, Safari, and Firefox.
+
+* Third-party CRMs: Optional integration with customer relationship management tools for advanced marketing.
+
+* Cloud-based Databases: For securely storing user, business, and appointment data.
+
+e) Communication Interfaces
+
+Eidos leverages various communication protocols:
+
+* HTTPS: Ensures secure data transmission between the platform and its users.
+
+* Email Protocols (SMTP): For sending email confirmations and updates.
+
+f) Memory
+
+Eidos requires scalable cloud storage to manage:
+
+* User data (e.g., customer profiles, appointment history).
+
+* Business-specific resources (e.g., logos, service images).
+
+* Analytics data for reporting and decision-making.
+
+g) Operations
+
+Eidos operates under a Software-as-a-Service (SaaS) model, offering the following operational features:
+
+* Cloud Hosting: All data is stored and managed on cloud servers, ensuring reliability and scalability.
+
+* Automated Backups: Regular backups of business and customer data to prevent data loss.
+
+* 24/7 Availability: Ensures that businesses and customers can access the platform at any time.
+
+h) Site Adaptation Requirements
+
+Eidos can adapt to specific business needs through configurable modules:
+
+* Localization Options: Supports multiple languages and time zones for diverse regions.
+
+* Custom Branding: Allows businesses to personalize their webpages with logos, colors, and unique content.
+
+* Service-Specific Adaptations: Enables customization of service durations, pricing models, and employee assignments based on business requirements.
 
 ### 1.3.2. Product functions
 Eidos' main function is to help businesses like beauty salons create a personalized digital space with a custom web page. The platform enables businesses to manage their identity, sales, and operations easily.  
@@ -48,9 +131,8 @@ Eidos has many functions as a website that aims for businesses to grow and impro
 ### 1.3.3. User characteristics
 Our target group is businesses, especially beauty salons that are looking to enhance their digital presence and optimize their logistics operations. Our platform users are supposed to know basic tech skills, like how to navigate a website, manage simple settings, and follow simple instructions. The platform will be accessible for a wide range of small business owners and managers, even those with limited technical experience. Eidos is being designed to be intuitive and easy to use, so everyone can access this kind of technological tool. 
 
- 
-
 ### 1.3.4. Limitations
+
 
 #### a) Regulatory Policies:
 The platform must adhere to Colombian data protection regulations (Law 1581 of 2012) regarding the storage and processing of personal data from both businesses and customers. Additionally, any promotional activities involving digital coupons and loyalty rewards must comply with applicable consumer protection laws.
@@ -111,7 +193,7 @@ https://repository.ucc.edu.co/server/api/core/bitstreams/658cd7af-1b13-4266-8442
 
 * **FR05.** The system should provide businesses with the ability to manage employee schedules.
 
-* **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with descriptions that include the name, pricing, and details about their content.
+* **FR06.** The Eidos application shall provide businesses with the ability to showcase products and services with descriptions that include a reference image, name, pricing, and details about their content.
 
 * **FR07.** The Eidos application shall provide businesses with the ability to display contact information, including address, phone number, and email, with the option to add more fields.
 
