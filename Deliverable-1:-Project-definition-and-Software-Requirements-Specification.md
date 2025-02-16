@@ -172,6 +172,54 @@ The user interface must prioritize simplicity and ease of use for business owner
 
 ## 1.4. Definitions
 
+#### Authentication:
+The process of verifying the identity of a user through credentials like usernames and passwords.
+
+#### Business ID:
+A unique identifier for each business registered in the Eidos system.
+
+#### Coupon:
+A digital voucher that provides discounts or promotional offers to customers.
+
+#### Database:
+An organized collection of data stored and accessed electronically.
+
+#### Employee Schedule:
+A timetable that lists employees' work hours and assigned duties.
+
+#### Encryption:
+The process of converting data into a secure format to prevent unauthorized access.
+
+#### LDR:
+Logical Database Requirement, specifying how data should be stored, accessed, and maintained.
+
+#### Service Appointment:
+A scheduled booking for a specific service provided by a business.
+
+#### SRS:
+Software Requirements Specification, a document outlining the functional and non-functional requirements of a system.
+
+#### User ID:
+A unique identifier assigned to each user in the system.
+
+#### User Profile:
+A digital record containing personal details, preferences, and history of a registered user.
+
+#### Dashboard:
+A user interface that provides an overview of key metrics, functions, and controls within the system.
+
+#### API:
+Application Programming Interface, a set of protocols and tools for building and integrating application software.
+
+#### Backup:
+A copy of data stored separately to ensure recovery in case of data loss or corruption.
+
+#### Frontend:
+The part of the application visible and interactive to users.
+
+#### Backend:
+The server-side logic and database management that support the frontend operations.
+
 # 2. References
 [1] Problemas de salones de belleza: ¿Cómo solucionarlos? Flowww.  
 https://www.flowww.com.mx/blog/problemas-de-salones-de-belleza-como-solucionarlos
