@@ -268,8 +268,6 @@ The Business Performance Analytics system provides businesses with actionable in
 
 ## 3.5. Logical database requirements
 
-## 3.5. Logical database requirements
-
 ### LDR01 (FR01, FR02)
 The database will store user account information, including unique IDs, encrypted passwords, email addresses, and account creation dates, ensuring secure storage and easy access for authentication.
 
