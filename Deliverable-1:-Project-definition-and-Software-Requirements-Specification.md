@@ -334,11 +334,13 @@ The Business Performance Analytics system provides businesses with actionable in
 ## 3.4. Performance requirements
 * **PR01.** The web app shall load the business profile page within 5 seconds after login, securing a fast Access to business details.
 
-* **PR02.** The web app shall sabe changes to a business profile within 3 seconds under normal conditions. 
+* **PR02.** The web app shall save changes to a business profile within 3 seconds under normal conditions. 
 
 * **PR03.** The web app should process appointment bookings or cancellations within 5 seconds, ensuring smooth customer interactions.
 
 * **PR04.** The web app should support up to 5 simultaneous users without performance issues, ensuring a smooth experience during regular usage.
+
+* **PR05.** Database queries should execute in less than 5 seconds to provide fast data retrieval and responsiveness.
 
 ## 3.5. Logical database requirements
 
@@ -372,6 +374,8 @@ The system design shall comply with external regulatory requirements, such as Co
 Given the limitations inherent in a university project, the design is constrained by available resources, including time, budget, and technical capabilities. As a result, the solution will employ readily available, cost-effective technologies and avoid high-complexity features that require extensive development or computational resources.
 
 # 4. Video
+
+https://youtu.be/qDKW8lQ8zPk
 
 # 5. Project management
 [GitHub Repository](https://github.com/Bosnape/Eidos)
