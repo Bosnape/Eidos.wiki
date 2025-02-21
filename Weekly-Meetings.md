@@ -58,3 +58,30 @@ I did some final adjustments to the domain model and finished the purpose and sc
 Kind of. I have doubts about the external interfaces and the extent of their functionalities, and because of that, it is taking me more time than expected.
 
 - What have you planned for this week? Finish my part of the deliverable: external interfaces and functions. Moreover, I have planned to start developing the demo of our project along with my teammates.
+
+## Weekly 4: 2025-02-20
+### Sofia Flores
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+
+- Are you facing any problem or issues?
+
+
+- What have you planned for this week?
+
+
+### Pablo Cabrejos
+- What work did you complete last week? I finished my part of the deliverable and also the demo for the review presentation.
+
+
+- Are you facing any problem or issues? I have some issues with the functional requirements. They are already enough in terms of scope but I think there could be more to add or change in order to bring about more value to the end users.
+
+
+- What have you planned for this week? Make modifications in the backlog so that both assignees and sprints are well balanced in terms of work. Additionally, I will work on some minor and numerous details of the website.
