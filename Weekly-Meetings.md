@@ -69,13 +69,14 @@ Kind of. I have doubts about the external interfaces and the extent of their fun
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
-
+Last week, I worked on refining the wiki for the first delivery. We assigned the pending tasks, classified the selected requirements to be developed as part of Sprint 1, and recorded the corresponding video for the submission.
 
 - Are you facing any problem or issues?
-
+The use of HTML is still a bit challenging for me since I had never worked with HTML or done any web development before.
 
 - What have you planned for this week?
-
+To implement what I learned in Workshop 1 by carrying out the first functional deliverable of our MVP, specifically the development of the business search bar functionality.
+Meet with my team to determine which requirements we will develop for Sprint 2 and discuss the retrospective on the first delivery.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I finished my part of the deliverable and also the demo for the review presentation.
