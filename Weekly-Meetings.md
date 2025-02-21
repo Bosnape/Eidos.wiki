@@ -84,4 +84,4 @@ Kind of. I have doubts about the external interfaces and the extent of their fun
 - Are you facing any problem or issues? I have some issues with the functional requirements. They are already enough in terms of scope but I think there could be more to add or change in order to bring about more value to the end users.
 
 
-- What have you planned for this week? Make modifications in the backlog so that both assignees and sprints are well balanced in terms of work. Additionally, I will work on some minor and numerous details of the website.
+- What have you planned for this week? Make modifications in the backlog so that both assignees and sprints are well balanced in terms of work. Also, I plan to work on some minor adjustments of the website. Finally, this week I am planning to meet with my team so that we can discuss about the retrospective.
