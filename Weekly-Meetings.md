@@ -63,9 +63,9 @@ Kind of. I have doubts about the external interfaces and the extent of their fun
 ### Sofia Flores
 - What work did you complete last week? I did my part of the demo and practice the pitch for the presentation. 
 
-- Are you facing any problem or issues? I had to learn HTLM and watch many tutorials because web apps is something I haven’t do before. Is not a problem but we have to be more organized and check all the assignments for the week. 
+- Are you facing any problem or issues? Watch many tutorials because web apps is something I haven’t do before. Is not a problem but we have to be more organized and check all the assignments for the week. 
 
-- What have you planned for this week? To keep learning about web development, work on the 
+- What have you planned for this week? To keep learning about web development, organizar my team for the spring 2 and check the assignments. Talk more about our performance on the Spring 1.
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
