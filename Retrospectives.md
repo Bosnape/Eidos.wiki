@@ -4,5 +4,6 @@
     We should keep effectively communicating with with another, talking about the tasks to work on during the week, and discussing ideas to improve the work flow in general. Also, we should keep checking the dark spots of our MVP, where some areas lack clarity, so that we can address them and refine the concept as a whole of what we really want to achieve in this project.
 
 * ### What should we start doing (process improvements)?
+A good practice to improve the project development process would be to meet all together after each member has completed their respective tasks to provide final observations and refinements on what each person developed. This way, there is more communication and socialization among team members regarding the part each one was responsible for. Additionally, the entire team can work together to polish any errors or inaccuracies that may have arisen during the development of the product in question.
     
 * ### What should we stop doing (process problems and bottlenecks)?
