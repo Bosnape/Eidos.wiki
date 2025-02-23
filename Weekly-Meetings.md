@@ -85,4 +85,4 @@ Meet with my team to determine which requirements we will develop for Sprint 2 a
 - Are you facing any problem or issues? I have some issues with the functional requirements. They are already enough in terms of scope but I think there could be more to add or change in order to bring about more value to the end users.
 
 
-- What have you planned for this week? Make modifications in the backlog so that both assignees and sprints are well balanced in terms of work. Also, I plan to work on some minor adjustments of the website. Finally, this week I am planning to meet with my team so that we can discuss about the retrospective.
+- What have you planned for this week? Make modifications in the backlog so that both assignees and sprints are well balanced in terms of work. In addition, I plan to work on some minor adjustments for the website. Finally, this week I am planning to meet with my team so that we can discuss about the retrospective.
