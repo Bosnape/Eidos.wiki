@@ -86,3 +86,30 @@ Meet with my team to determine which requirements we will develop for Sprint 2 a
 
 
 - What have you planned for this week? Make modifications in the backlog so that both assignees and sprints are well balanced in terms of work. In addition, I plan to work on some minor adjustments for the website. Finally, this week I am planning to meet with my team so that we can discuss about the retrospective.
+
+## Weekly 5: 2025-02-24
+### Sofia Flores
+- What work did you complete last week? 
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+
+- Are you facing any problem or issues?
+
+
+- What have you planned for this week?
+
+
+### Pablo Cabrejos
+- What work did you complete last week?
+
+
+- Are you facing any problem or issues?
+
+
+- What have you planned for this week? 
