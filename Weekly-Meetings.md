@@ -97,12 +97,15 @@ Meet with my team to determine which requirements we will develop for Sprint 2 a
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
+I finished, with the help of one of my teammates, the functionality of the business search bar to meet the functional requirements we wanted to deliver in the first sprint.
 
 
 - Are you facing any problem or issues?
+I need to explore more about HTML and Django to become more familiar with the file system we are using for the project's development.
 
 
 - What have you planned for this week?
+Start researching and working on the requirements that I need to program and adapt for sprint 2.
 
 
 ### Pablo Cabrejos
