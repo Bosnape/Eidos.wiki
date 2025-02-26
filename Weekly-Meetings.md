@@ -109,10 +109,10 @@ Start researching and working on the requirements that I need to program and ada
 
 
 ### Pablo Cabrejos
-- What work did you complete last week?
+- What work did you complete last week? I dicussed with my teammates the restrospective of the Sprint 1 and finished the demo for the first review of the project. Also, me and my team reached a common ground for the distribution of functional requirements (FR) among the sprints and the assignment of FR for the Sprint 2; and their respective assignees.
 
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? Nothing currently.
 
 
-- What have you planned for this week? 
+- What have you planned for this week? Develop the second workshop about HTML and CSS and, making use of that knowledge I will start working on the FR that I was assigned with.
