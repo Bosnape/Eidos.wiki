@@ -112,7 +112,7 @@ Start researching and working on the requirements that I need to program and ada
 - What work did you complete last week? I discussed with my teammates the restrospective of the Sprint 1, and finished the demo for the first review of the project. Also, me and my team reached a common ground for the distribution of functional requirements (FR) among the sprints and the assignment of the FR for the Sprint 2 with their respective assignee.
 
 
-- Are you facing any problem or issues? Nothing currently.
+- Are you facing any problem or issues? Not currently.
 
 
 - What have you planned for this week? Develop the second workshop about HTML and CSS and, making use of that knowledge, I will start working on the FR that I was assigned with.
