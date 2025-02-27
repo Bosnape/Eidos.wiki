@@ -89,11 +89,11 @@ Meet with my team to determine which requirements we will develop for Sprint 2 a
 
 ## Weekly 5: 2025-02-24
 ### Sofia Flores
-- What work did you complete last week? 
+- What work did you complete last week? With my teammates we discuss how did we feel doing the Sprint One. 
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? Not now
 
-- What have you planned for this week? 
+- What have you planned for this week? Start working on the requirements I choose for the Sprint Two. Do some research about how to do it.
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
