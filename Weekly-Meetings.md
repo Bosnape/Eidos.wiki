@@ -127,13 +127,14 @@ Start researching and working on the requirements that I need to program and ada
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
-
-
+I looked further into Django’s structure and how to manage it, and the development of Workshop #2 proposed in the course was really helpful for this. I also started working on building the functionality for creating the product and service catalog.
 
 - Are you facing any problem or issues?
+So far, there’s nothing I haven’t been able to handle.
 
 
 - What have you planned for this week?
+My next step is to finish developing the product and service catalog functionality (which involves everything related to registering, editing, displaying, and other tasks connected to the products and services a business offers).
 
 
 ### Pablo Cabrejos
