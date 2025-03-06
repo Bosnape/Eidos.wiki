@@ -116,3 +116,31 @@ Start researching and working on the requirements that I need to program and ada
 
 
 - What have you planned for this week? Develop the second workshop about HTML and CSS and, making use of that knowledge, I will start working on the FR that I was assigned with.
+
+## Weekly 6: 2025-03-05
+### Sofia Flores
+- What work did you complete last week? 
+
+- Are you facing any problem or issues? 
+
+- What have you planned for this week?
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+
+
+- Are you facing any problem or issues?
+
+
+- What have you planned for this week?
+
+
+### Pablo Cabrejos
+- What work did you complete last week?
+
+
+- Are you facing any problem or issues? 
+
+
+- What have you planned for this week?
