@@ -138,10 +138,10 @@ My next step is to finish developing the product and service catalog functionali
 
 
 ### Pablo Cabrejos
-- What work did you complete last week?
+- What work did you complete last week? I finished Workshop #2 and I started working on the functional requirements assigned to me.
 
 
-- Are you facing any problem or issues? 
+- Are you facing any problem or issues? Not currently.
 
 
-- What have you planned for this week?
+- What have you planned for this week? I plan to work on the Components Model and develop some pages of the website in order to make advancements in the functional requirements.
