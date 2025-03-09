@@ -123,7 +123,7 @@ Start researching and working on the requirements that I need to program and ada
 
 - Are you facing any problem or issues? Actually, no. 
 
-- What have you planned for this week? 
+- What have you planned for this week? This week I will refine the deployment model and work on the second deliverable. 
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
