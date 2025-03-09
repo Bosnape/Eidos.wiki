@@ -119,11 +119,11 @@ Start researching and working on the requirements that I need to program and ada
 
 ## Weekly 6: 2025-03-05
 ### Sofia Flores
-- What work did you complete last week? 
+- What work did you complete last week? This week I finished workshop #2 and started to complete the requirements assigned to me.
 
-- Are you facing any problem or issues? 
+- Are you facing any problem or issues? Actually, no. 
 
-- What have you planned for this week?
+- What have you planned for this week? 
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
