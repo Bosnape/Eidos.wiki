@@ -132,7 +132,6 @@ I looked further into Django’s structure and how to manage it, and the develop
 - Are you facing any problem or issues?
 So far, there’s nothing I haven’t been able to handle.
 
-
 - What have you planned for this week?
 My next step is to finish developing the product and service catalog functionality (which involves everything related to registering, editing, displaying, and other tasks connected to the products and services a business offers).
 
@@ -140,8 +139,28 @@ My next step is to finish developing the product and service catalog functionali
 ### Pablo Cabrejos
 - What work did you complete last week? I finished Workshop #2 and I started working on the functional requirements assigned to me.
 
+- Are you facing any problem or issues? Not currently.
+
+- What have you planned for this week? I plan to work on the Components Model and develop some pages of the website in order to make advancements in the functional requirements.
+
+## Weekly 7: 2025-03-14
+### Sofia Flores
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week?
+
+### Pablo Cabrejos
+- What work did you complete last week? I worked on the functional requirements that were assigned to me, but there are some minor details left to tackle.
 
 - Are you facing any problem or issues? Not currently.
 
-
-- What have you planned for this week? I plan to work on the Components Model and develop some pages of the website in order to make advancements in the functional requirements.
+- What have you planned for this week? Meet with my team to merge the changes that we have done in the django project. Also, I will refine the component diagram and make the necessary changes.
