@@ -153,10 +153,13 @@ My next step is to finish developing the product and service catalog functionali
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
+Last week, I started developing a couple of functionalities related to adding and viewing products/services for each business.
 
 - Are you facing any problem or issues?
+For now, no.
 
 - What have you planned for this week?
+I aim to complete the development of all functionalities related to business services, such as adding, deleting, editing, and viewing. Additionally, I will work on functionalities for linking each business's social media accounts and allowing users to view them through interactive buttons.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I worked on the functional requirements that were assigned to me, but there are some minor details left to tackle.
