@@ -21,4 +21,4 @@
 # 5. Project management 
 * [Project Wiki](https://github.com/Bosnape/Eidos/wiki)  
 
-* [Project backlog](https://github.com/users/Bosnape/projects/3/views/2)
+* [Project Backlog](https://github.com/users/Bosnape/projects/3/views/2)
