@@ -11,7 +11,23 @@
 
 
 # 2. Mockups
+## Business login
+![Screenshot 2025-03-16 221134](https://github.com/user-attachments/assets/8b49ebcd-cf7b-42dc-a9b9-401311bce162)
 
+## Business dashboard
+![Screenshot 2025-03-16 221149](https://github.com/user-attachments/assets/e0f89667-8b1f-46f4-927d-b12c39488cda)
+
+## Business service management
+![Screenshot 2025-03-16 221318](https://github.com/user-attachments/assets/0ba05b04-d215-4ef5-b60e-d1bd51179930)
+
+## Business portfolio and employee management
+![WhatsApp Image 2025-03-16 at 8 35 46 PM](https://github.com/user-attachments/assets/6e1d70f9-8cc4-4cbb-a8c3-e558dbb1e3de)
+
+## Business profile management
+![Screenshot 2025-03-16 221224](https://github.com/user-attachments/assets/a07f200f-19a3-4dc6-a133-1950ca75ebbc)
+
+## Business Public Page 
+![Screenshot 2025-03-16 223316](https://github.com/user-attachments/assets/e763b172-a3ea-4b8d-88ce-d49d5c61bdbb)
 
 # 3. Repository 
 [GitHub Repository](https://github.com/Bosnape/Eidos)
