@@ -7,7 +7,7 @@
 ![Diagrama de componentes Eidos](https://github.com/user-attachments/assets/f61ce1e8-82fb-4e45-9017-df008a994b40)
 
 ## 1.3. Data Model
-
+![image](https://github.com/user-attachments/assets/26570a9b-c7ac-4636-b201-3da519062a9f)
 
 # 2. Mockups
 ## Business login
