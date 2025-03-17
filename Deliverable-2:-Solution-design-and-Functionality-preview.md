@@ -1,11 +1,10 @@
 # 1. Architecture & Data 
 
 ## 1.1. Deployment Diagram
-
 ![Untitled Workspace](https://github.com/user-attachments/assets/725d40a5-cacc-41dd-8201-d168ccf45665)
 
 ## 1.2. Component Diagram 
-
+![Diagrama de componentes Eidos](https://github.com/user-attachments/assets/f61ce1e8-82fb-4e45-9017-df008a994b40)
 
 ## 1.3. Data Model
 
@@ -26,7 +25,7 @@
 ## Business profile management
 ![Screenshot 2025-03-16 221224](https://github.com/user-attachments/assets/a07f200f-19a3-4dc6-a133-1950ca75ebbc)
 
-## Business Public Page 
+## Business public page 
 ![Screenshot 2025-03-16 223316](https://github.com/user-attachments/assets/e763b172-a3ea-4b8d-88ce-d49d5c61bdbb)
 
 # 3. Repository 
