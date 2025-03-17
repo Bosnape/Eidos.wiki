@@ -33,6 +33,7 @@
 
 # 4. Video
 
+[Video - Deliverable 2](https://youtu.be/DcNG63g8deM?si=qPAFyVLwkcvt6JYR)
 
 # 5. Project management 
 * [Project Wiki](https://github.com/Bosnape/Eidos/wiki)  
