@@ -4,7 +4,7 @@
 ![Untitled Workspace](https://github.com/user-attachments/assets/725d40a5-cacc-41dd-8201-d168ccf45665)
 
 ## 1.2. Component Diagram 
-![Diagrama de componentes Eidos](https://github.com/user-attachments/assets/f61ce1e8-82fb-4e45-9017-df008a994b40)
+![Diagrama de componentes Eidos](https://github.com/user-attachments/assets/38615680-6614-476d-938b-008ccea1874a)
 
 ## 1.3. Data Model
 ![image](https://github.com/user-attachments/assets/26570a9b-c7ac-4636-b201-3da519062a9f)
