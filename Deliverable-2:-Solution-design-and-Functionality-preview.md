@@ -1,8 +1,8 @@
 # 1. Architecture & Data 
 
 ## 1.1. Deployment Diagram
-![Untitled Workspace](https://github.com/user-attachments/assets/fc9140c3-81b1-4a01-adaa-92e4299a1d12)
 
+![Untitled Workspace](https://github.com/user-attachments/assets/725d40a5-cacc-41dd-8201-d168ccf45665)
 
 ## 1.2. Component Diagram 
 
