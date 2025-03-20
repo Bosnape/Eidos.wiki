@@ -1,7 +1,7 @@
 # 1. Architecture & Data 
 
 ## 1.1. Deployment Diagram
-![Untitled Workspace](https://github.com/user-attachments/assets/725d40a5-cacc-41dd-8201-d168ccf45665)
+<img width="1162" alt="Captura de Pantalla 2025-03-20 a la(s) 11 51 24 a  m" src="https://github.com/user-attachments/assets/e7ae7069-492f-4bb1-a21f-1c34a3a106a0" />
 
 ## 1.2. Component Diagram 
 ![Diagrama de componentes Eidos](https://github.com/user-attachments/assets/38615680-6614-476d-938b-008ccea1874a)
