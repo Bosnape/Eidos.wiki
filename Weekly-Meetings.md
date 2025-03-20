@@ -145,11 +145,11 @@ My next step is to finish developing the product and service catalog functionali
 
 ## Weekly 7: 2025-03-14
 ### Sofia Flores
-- What work did you complete last week?
+- What work did you complete last week? The development of the requirements that where assigned to me. Also the adjustment of the deployment model of our proyect
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? Not at all
 
-- What have you planned for this week? 
+- What have you planned for this week? To include my requirements on the main branch of the code
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?

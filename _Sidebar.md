@@ -16,5 +16,5 @@
 5. [[Elevator Pitch]]
 6. [[High Level Diagram]]
 7. [[Data Model]]
-8. [[Components Model]]
-9. [[Deployment Model]]
+8. [[Component Diagram]]
+9. [[Deployment Diagram]]
