@@ -167,3 +167,25 @@ I aim to complete the development of all functionalities related to business ser
 - Are you facing any problem or issues? Not currently.
 
 - What have you planned for this week? Meet with my team to merge the changes that we have done in the django project. Also, I will refine the component diagram and make the necessary changes.
+
+## Weekly 8: 2025-03-20
+### Sofia Flores
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Pablo Cabrejos
+- What work did you complete last week? I finished the component diagram for the deliverable #2 and improved the appearance of the pages related to services, portfolio, and employees.
+
+- Are you facing any problem or issues? Not currenlty.
+
+- What have you planned for this week? Discuss with my teammates what did we learn during Sprint 2 and also what are some improvements that we can implement for Sprint 3. On this same line of thought, we are going to distribute the questions of the restrospective to leave on record our introspection.
