@@ -8,3 +8,14 @@
     
 * ### What should we stop doing (process problems and bottlenecks)?
     We should stop relying solely on the backlog for task management, as it may not provide the best visibility of work in progress. Implementing a dedicated task tracking application could help optimize workflows. Also, stop relying on time. Anticipating weekly deliverables and reviewing class content in advance would allow us to focus more efficiently on resolving queries.
+
+## Retrospective 2: 2025-03-21
+
+* ### What should we keep doing (best practices)?
+    
+
+* ### What should we start doing (process improvements)?
+    We should start defining clearly what each of us will develop on the following Sprint. This means that, we should establish some minimal criteria for the assignment of the functional requirements (different from what is present on the backlog) in order to bring about consistent results and ensure that every team member is aligned with the Sprint's objectives.
+    
+* ### What should we stop doing (process problems and bottlenecks)?
+    
