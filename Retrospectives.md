@@ -12,7 +12,8 @@
 ## Retrospective 2: 2025-03-21
 
 * ### What should we keep doing (best practices)?
-Divide the development of application functionalities in order of difficulty, so that what each team member must carry out for the sprint is more or less comparable to what other members have in terms of effort and time for the completion of their contributions.
+    Divide the development of application functionalities in order of difficulty, so that what each team member must carry out for the sprint is more or less comparable to what other members have in terms of effort and time for the completion of their contributions.
+    Consult with other team members about ideas that arise regarding how certain functionalities or complementary elements of the project development can be carried out.
 
 * ### What should we start doing (process improvements)?
     We should start defining clearly what each of us will develop on the following Sprint. This means that, we should establish some minimal criteria for the assignment of the functional requirements (different from what is present on the backlog) in order to bring about consistent results and ensure that every team member is aligned with the Sprint's objectives.
