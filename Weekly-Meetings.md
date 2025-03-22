@@ -178,11 +178,13 @@ I aim to complete the development of all functionalities related to business ser
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
+Definitively finish the functionalities related to services and social networks, which were supported during delivery #2. In addition to defining with my team the final details of the delivery and correcting the diagrams that we had previously proposed to represent some parts of the architecture or project planning.
 
 - Are you facing any problem or issues?
+For the moment I don't think there are any, everything has flowed well during the last week of sprint 2.
 
 - What have you planned for this week? 
-
+For this week I plan to meet with my team members to carry out the planning of the next sprint, so that what we establish from the beginning of said sprint is what adds value to our project and deserves to be shown in the next delivery.
 ### Pablo Cabrejos
 - What work did you complete last week? I finished the component diagram for the deliverable #2 and improved the appearance of the pages related to services, portfolio, and employees.
 
