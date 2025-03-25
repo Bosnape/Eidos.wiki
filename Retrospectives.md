@@ -21,4 +21,9 @@
     We should start defining clearly what each of us will develop on the following Sprint. This means that, we should establish some minimal criteria for the assignment of the functional requirements (different from what is present on the backlog) in order to bring about consistent results and ensure that every team member is aligned with the Sprint's objectives.
     
 * ### What should we stop doing (process problems and bottlenecks)?
+Assuming requirements are complete and well-defined. We need to review and refine all requirements before each Sprint to ensure clarity and accurately determine the workload.
+
+Assigning tasks without clear criteria. A lack of defined guidelines for task distribution can lead to imbalances and misalignment with Sprint objectives. Establishing clear assignment criteria will improve organization.
+
+Making isolated decisions on functionalities. Team members should collaborate before finalizing how to develop certain features to ensure better integration and reduce rework.
     
