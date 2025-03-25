@@ -170,11 +170,11 @@ I aim to complete the development of all functionalities related to business ser
 
 ## Weekly 8: 2025-03-20
 ### Sofia Flores
-- What work did you complete last week?
+- What work did you complete last week? Last week I finished my spring two requirements, implemented them to the main code and prepared for delivery two. I refined the deployment diagram, as it was missing details and I wasn't sure how to integrate some things. 
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? For this week I have not had any complications. everything is going smoothly.
 
-- What have you planned for this week? 
+- What have you planned for this week? For this week, the team will meet and we will plan spring three. We will hand out the requirements for that sprint and socialize how we feel we are working this month and what can be improved for the following weeks. 
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
