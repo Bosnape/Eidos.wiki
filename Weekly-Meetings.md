@@ -81,9 +81,7 @@ Meet with my team to determine which requirements we will develop for Sprint 2 a
 ### Pablo Cabrejos
 - What work did you complete last week? I finished my part of the deliverable and also the demo for the review presentation.
 
-
 - Are you facing any problem or issues? I have some issues with the functional requirements. They are already enough in terms of scope but I think there could be more to add or change in order to bring about more value to the end users.
-
 
 - What have you planned for this week? Make modifications in the backlog so that both assignees and sprints are well balanced in terms of work. In addition, I plan to work on some minor adjustments for the website. Finally, this week I am planning to meet with my team so that we can discuss about the retrospective.
 
@@ -99,21 +97,16 @@ Meet with my team to determine which requirements we will develop for Sprint 2 a
 - What work did you complete last week?
 I finished, with the help of one of my teammates, the functionality of the business search bar to meet the functional requirements we wanted to deliver in the first sprint.
 
-
 - Are you facing any problem or issues?
 I need to explore more about HTML and Django to become more familiar with the file system we are using for the project's development.
-
 
 - What have you planned for this week?
 Start researching and working on the requirements that I need to program and adapt for sprint 2.
 
-
 ### Pablo Cabrejos
 - What work did you complete last week? I discussed with my teammates the restrospective of the Sprint 1, and finished the demo for the first review of the project. Also, me and my team reached a common ground for the distribution of functional requirements (FR) among the sprints and the assignment of the FR for the Sprint 2 with their respective assignee.
 
-
 - Are you facing any problem or issues? Not currently.
-
 
 - What have you planned for this week? Develop the second workshop about HTML and CSS and, making use of that knowledge, I will start working on the FR that I was assigned with.
 
@@ -134,7 +127,6 @@ So far, there’s nothing I haven’t been able to handle.
 
 - What have you planned for this week?
 My next step is to finish developing the product and service catalog functionality (which involves everything related to registering, editing, displaying, and other tasks connected to the products and services a business offers).
-
 
 ### Pablo Cabrejos
 - What work did you complete last week? I finished Workshop #2 and I started working on the functional requirements assigned to me.
@@ -185,9 +177,32 @@ For the moment I don't think there are any, everything has flowed well during th
 
 - What have you planned for this week? 
 For this week I plan to meet with my team members to carry out the planning of the next sprint, so that what we establish from the beginning of said sprint is what adds value to our project and deserves to be shown in the next delivery.
+
 ### Pablo Cabrejos
 - What work did you complete last week? I finished the component diagram for the deliverable #2 and improved the appearance of the pages related to services, portfolio, and employees.
 
 - Are you facing any problem or issues? Not currently.
 
 - What have you planned for this week? Discuss with my teammates what did we learn during Sprint 2 and also what are some improvements that we can implement for Sprint 3. On this same line of thought, we are going to distribute the questions of the restrospective to leave on record our introspection.
+
+## Weekly 9: 2025-03-28
+### Sofia Flores
+- What work did you complete last week? 
+
+- Are you facing any problem or issues? 
+
+- What have you planned for this week?
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Pablo Cabrejos
+- What work did you complete last week? I did some modifications to the appearance of the website. Also, I met with my team to talk about the functional requirements that we are going to tackle in Sprint 3.
+
+- Are you facing any problem or issues? Not currently.
+
+- What have you planned for this week? Finish the third workshop about data analytics.
