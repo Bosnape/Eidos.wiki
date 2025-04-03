@@ -1,4 +1,5 @@
 # Draft
 
 ## Brand Book
-![Eidos App](https://github.com/user-attachments/assets/69f14206-11d3-4e7e-a6bc-ec159c5a2bf2)
+
+![Eidos App (1)](https://github.com/user-attachments/assets/43b7ea7e-a7e6-4def-90b5-bba498ce7287)
