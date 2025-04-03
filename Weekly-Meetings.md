@@ -195,10 +195,13 @@ For this week I plan to meet with my team members to carry out the planning of t
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
+I met with my teammates to plan Sprint 3. We established and distributed the requirements we aim to complete during this sprint. I took note of my assignments to keep them in mind.
 
 - Are you facing any problem or issues?
+So far, I have not encountered any issues.
 
-- What have you planned for this week? 
+- What have you planned for this week?
+This week, I will begin developing my assigned tasks for this sprint, as well as working with my team to determine the content we will submit for the current sprint delivery.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I did some modifications to the appearance of the website. Also, I met with my team to talk about the functional requirements that we are going to tackle in Sprint 3.
