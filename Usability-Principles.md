@@ -1,4 +1,4 @@
-# Draft
+## Draft
 
 | **Principle** | **Reference Image** | **Rating**|
 |:------------:|---------------------|-----------|
