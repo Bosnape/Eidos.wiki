@@ -1,10 +1,4 @@
 # Draft
 
-## Logo
-![Eidos logo 1](https://github.com/user-attachments/assets/e9aabd9c-cb85-4c2c-b4d8-b116718d600a)
-
-## Slogan
-Elevate Your Identity, Empower Your Growth.
-
-## Color palette
-
+## BrandBook
+![Eidos App](https://github.com/user-attachments/assets/69f14206-11d3-4e7e-a6bc-ec159c5a2bf2)
