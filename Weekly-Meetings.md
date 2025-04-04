@@ -209,3 +209,26 @@ This week, I will begin developing my assigned tasks for this sprint, as well as
 - Are you facing any problem or issues? Not currently.
 
 - What have you planned for this week? Finish the third workshop about data analytics.
+
+## Weekly 10: 2025-04-03
+### Sofia Flores
+- What work did you complete last week? 
+
+- Are you facing any problem or issues? 
+
+- What have you planned for this week?
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week?
+
+### Pablo Cabrejos
+- What work did you complete last week? I finished the Sprint Planning with my team.
+
+- Are you facing any problem or issues? Not currently.
+
+- What have you planned for this week? Start developing the functional requirements related to data analytics and discuss with my teammates
+details about the brand identity for Eidos.
