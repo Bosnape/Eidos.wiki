@@ -212,11 +212,11 @@ This week, I will begin developing my assigned tasks for this sprint, as well as
 
 ## Weekly 10: 2025-04-03
 ### Sofia Flores
-- What work did you complete last week? 
+- What work did you complete last week? I did start to define what Staff Schedule Management  means, so I can divide the requirement that I did decide to work on this Sprint. It´s not reported on the backlog yet. 
 
-- Are you facing any problem or issues? 
+- Are you facing any problem or issues? No
 
-- What have you planned for this week?
+- What have you planned for this week? Start developing the requirements and report the division on the backlog
 
 ### Juan Jose Rodriguez
 - What work did you complete last week?
