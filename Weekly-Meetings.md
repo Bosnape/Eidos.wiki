@@ -219,11 +219,11 @@ This week, I will begin developing my assigned tasks for this sprint, as well as
 - What have you planned for this week? Start developing the requirements and report the division on the backlog
 
 ### Juan Jose Rodriguez
-- What work did you complete last week? Definir detalles de la planeación del sprint y la entrega #2 con mi equipo.
+- What work did you complete last week? Define the planning details for the sprint and delivery #2 with my team
 
-- Are you facing any problem or issues? Por ahora ningun problema.
+- Are you facing any problem or issues? No problems so far.
 
-- What have you planned for this week? Trabajar en el desarrollo de funcionalidades de los requerimientos que me toca desarrollar para la siguiente entrega. 
+- What have you planned for this week? Work on developing the functionalities of the requirements assigned to me, related to appointment management. Do some research on how I can carry out these functionalities.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I finished the Sprint Planning with my team.
