@@ -232,3 +232,25 @@ This week, I will begin developing my assigned tasks for this sprint, as well as
 
 - What have you planned for this week? Start developing the functional requirements related to data analytics and discuss with my teammates
 details about the brand identity for Eidos.
+
+## Weekly 11: 2025-04-11
+### Sofia Flores
+- What work did you complete last week?
+
+- Are you facing any problem or issues? 
+
+- What have you planned for this week? 
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week?
+
+### Pablo Cabrejos
+- What work did you complete last week? I finished with my teammates the first draft of the brand identity activity for Eidos and, also, the activity regarding the usability principles for the web app.
+
+- Are you facing any problem or issues? Not currently.
+
+- What have you planned for this week? Develop the brand identity kit for Eidos and start working on the data analytics feature.
