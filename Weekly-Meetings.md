@@ -242,11 +242,11 @@ details about the brand identity for Eidos.
 - What have you planned for this week? 
 
 ### Juan Jose Rodriguez
-- What work did you complete last week?
+- What work did you complete last week? I finished developing the appointment scheduling functionality, including everything it involved, and using an Appointment model that the entire team agreed on.
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? I had some issues because I initially developed several functions related to client-type users within the business app, and later realized it would be better to have a new customer app. Moving everything over made it a bit difficult to get everything working again, but in the end, I managed to solve it and left everything in order.
 
-- What have you planned for this week?
+- What have you planned for this week? My next steps are to finish the other two appointment-related functionalities assigned to me in the backlog for sprint 3, integrate all the functionalities with those developed by my teammates, and complete delivery number 3.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I finished with my teammates the first draft of the brand identity activity for Eidos and, also, the activity regarding the usability principles for the web app.
