@@ -15,7 +15,7 @@
 ![Eidos logo 1](https://github.com/user-attachments/assets/8a4b0cda-d711-438f-b7c8-56acb35cf533)
 
 ### Slogan
-
+![Eidos Slogan](https://github.com/user-attachments/assets/aef68460-5956-4174-a9c8-2e7613108e8f)
 
 ### Main Interfaces
 
