@@ -89,56 +89,86 @@ The system is composed of three core components:
 ## 1.3. Data Model
 ![image](https://github.com/user-attachments/assets/840b3692-1d2d-4e79-8d35-117d9feada0f)
 
-### 1. Entidades existentes con modificaciones
-**Account:**
-- Se renombró el atributo register_date a date_joined, para reflejar con mayor claridad la fecha de creación de la cuenta.
-- Se conservan email, is_active e is_staff sin cambios adicionales de estructura.
+### 1. Existing Entities with Modifications
+Account:
 
-**Employee:**
-- El FK original business pasa a denominarse business_id, apuntando ahora a la entidad BusinessAccount.
-- job_description cambia su tipo de Varchar a text, permitiendo descripciones de extensión variable.
-- Se mantiene la foto (photo), nombre (name) y teléfono (phone) sin más alteraciones funcionales.
+-The attribute register_date was renamed to date_joined to more clearly reflect the account creation date.
 
-**Service:**
-- El FK business se renombra a business_id, referenciando BusinessAccount.
-- price deja de ser Double para convertirse en decimal, facilitando precisión monetaria.
-- creation_date pasa a created_at para homogeneizar con otras marcas temporales.
-- PortfolioItem (antes Portfolio_Item)
-- El FK business ahora es business_id, enlazando con BusinessAccount.
+-Attributes such as email, is_active, and is_staff remain unchanged in structure.
 
-### 2. Entidades renombradas y atributos consolidados
-- BusinessAccount (antes business_account)
-- Se homogeneiza el nombre de la entidad a BusinessAccount.
-- El antiguo FK id_account se reemplaza por user_id, apuntando a Account.
-- business_email pasa a email; se mantiene address, phone y el conjunto de URLs de redes sociales, rebautizadas como instagram, facebook, twitter y tiktok.
-- Se añade el campo description (tipo text) para una presentación más rica del negocio.
+#### Employee:
 
-### 3. Nuevas entidades incorporadas
-**Customer:**
-- Gestiona al usuario final que agenda servicios.
-- Contiene first_name, last_name and identification, con FK user_id → Account.
+-The original foreign key business was renamed to business_id, now pointing to the BusinessAccount entity.
 
-**Appointment:**
-- Representa la reserva de un servicio.
-- Atributos clave: date, time, price, payment_method, duration_minutes, customer_satisfaction, repeat_customer, no_show y status.
-- FKs: customer_id (→ Customer), business_id (→ BusinessAccount), service_id (→ Service) y barber_id (→ Employee).
-- Schedule, Shift y Availability
-- Schedule: ventana temporal asignable a un empleado, con start_date, end_date, is_active, created_at y updated_at. FK business_id, employee_id.
-- Shift: desglosa días y franjas horarias (campo day_of_week, start_time, end_time) vinculadas mediante FK schedule_id.
-- Availability: registra excepciones de disponibilidad (date, is_available, reason) por empleado (FK employee_id).
+-job_description was changed from a Varchar to a Text type, allowing for variable-length descriptions.
 
-### 4. Actualización de relaciones
-- Se uniformiza la convención de claves foráneas: siempre en formato <entidad>_id.
-- Account mantiene relación 1–N con Customer y BusinessAccount.
-- BusinessAccount ahora centraliza la gestión de sus servicios, empleados, citas, portafolios y horarios (Service, Employee, Appointment, PortfolioItem, Schedule).
-- Se añaden nuevas direcciones de relación:
-  * Customer 1–N ↔ Appointment (reserva)
-  * Employee 1–N ↔ Schedule / Availability / Appointment
-  * Schedule 1–N ↔ Shift
+-photo, name, and phone are kept without further functional changes.
 
-### 5. Tipos de datos y convenciones generales
-- Se adopta decimal para montos monetarios, mejorando precisión frente a double.
-- Se unifican marcas temporales bajo el sufijo _at (created_at, updated_at, date_joined).
+#### Service:
+
+-The foreign key business was renamed to business_id, referencing BusinessAccount.
+
+-price was changed from Double to Decimal, improving monetary precision.
+
+-creation_date was renamed to created_at for consistency with other timestamp fields.
+
+-PortfolioItem (formerly Portfolio_Item):
+
+-The foreign key business is now business_id, linking to BusinessAccount.
+
+### 2. Renamed Entities and Consolidated Attributes
+-BusinessAccount (formerly business_account):
+
+-The entity name was standardized as BusinessAccount.
+
+-The former foreign key id_account was replaced with user_id, referencing Account.
+
+-business_email was renamed to email. address, phone, and social media URLs are retained, now named instagram, facebook, twitter, and tiktok.
+
+-A new field description (of type Text) was added for a richer business presentation.
+
+### 3. Newly Added Entities
+#### Customer:
+
+-Manages the end user who books services.
+
+-Includes first_name, last_name, and identification, with a foreign key user_id → Account.
+
+#### Appointment:
+
+-Represents the booking of a service.
+
+-Key attributes: date, time, price, payment_method, duration_minutes, customer_satisfaction, repeat_customer, no_show, and status.
+
+-Foreign keys: customer_id (→ Customer), business_id (→ BusinessAccount), service_id (→ Service), and barber_id (→ Employee).
+
+-Schedule, Shift, and Availability:
+
+-Schedule: Time window assigned to an employee, with start_date, end_date, is_active, created_at, and updated_at. FKs: business_id, employee_id.
+
+-Shift: Breaks down days and time slots (day_of_week, start_time, end_time) linked via FK schedule_id.
+
+-Availability: Records exceptions to availability (date, is_available, reason) per employee (FK employee_id).
+
+### 4. Relationship Updates
+-Foreign key naming conventions are standardized to use the _id suffix.
+
+-Account maintains a 1–N relationship with both Customer and BusinessAccount.
+
+-BusinessAccount now centralizes the management of services, employees, appointments, portfolios, and schedules (Service, Employee, Appointment, PortfolioItem, Schedule).
+
+-New relationship directions added:
+
+-Customer 1–N ↔ Appointment (booking)
+
+-Employee 1–N ↔ Schedule / Availability / Appointment
+
+-Schedule 1–N ↔ Shift
+
+### 5. Data Types and General Conventions
+Decimal is used for monetary values to improve precision over Double.
+
+-Timestamps are unified using the _at suffix (created_at, updated_at, date_joined).
 
 # 2. Corporate Image
 
