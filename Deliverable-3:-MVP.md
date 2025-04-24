@@ -4,24 +4,25 @@
 
 
 ## 1.2. Component Diagram 
-![Diagrama de componentes Eidos S3 (1)](https://github.com/user-attachments/assets/fd88db11-d4f1-4e94-a9fc-b7ac2144a2f0)
+![Diagrama de componentes Eidos (1)](https://github.com/user-attachments/assets/678bc0f0-c1d8-4ae0-a5e5-2855fae5d5ae)
 
 ### General Overview
 
 ### Functional requirements:
 | **FR** | **Function** | **FR** | **Function** | **FR** | **Function** |
 |:------:|:------------:|:------:|:------------:|:------:|:------------:|
-| **FR01** | | **FR02** | registerBusinessInfo and registerBusinessUser | **FR03** | |
-| **FR04** | | **FR05** | | **FR06** | |
-| **FR07** | | **FR08** | | **FR09** | |
-| **FR10** | | **FR11** | | **FR12** | |
-| **FR13** | | **FR14** | | **FR15** | | 
-| **FR16** | | **FR17** | | **FR18** | |
-| **FR19** | | **FR20** | | **FR21** | |
-| **FR22** | | **FR23** | | **FR24** | |
-| **FR25** | | **FR26** | | **FR27** | |
-| **FR28** | | **FR29** | | **FR30** | |
-| **FR28** | | **FR29** | | **FR30** | | 
+| **FR01** | loginBusiness | **FR02** | registerBusinessInfo and registerBusinessUser | **FR03** | registerBusinessInfo and registerBusinessUser |
+| **FR04** | addEmployee | **FR05** | | **FR06** | displayProfile |
+| **FR07** | displayProfile | **FR08** | searchBusiness | **FR09** | bookAppointment |
+| **FR10** | | **FR11** | cancelAppointment | **FR12** | |
+| **FR13** | getStatisticsSummary | **FR14** | listUserAppointments | **FR15** | | 
+| **FR16** | | **FR17** | | **FR18** | displayProfile |
+| **FR19** | updateSocialMedia | **FR20** | | **FR21** | addPortfolio |
+| **FR22** | dashboardServicesView | **FR23** | editService | **FR24** | deleteService |
+| **FR25** | addService | **FR26** | displayProfile | **FR27** | logoutBusiness |
+| **FR28** | manageProfile | **FR29** | listPortfolio | **FR30** | listEmployees |
+| **FR31** | generateAllCharts | **FR32** | getMonthlySummary | **FR33** | getAnnualSummary | 
+| **FR34** | registerCustomer | **FR35** | loginBusiness | **FR36** | | 
 
 ## 1.3. Data Model
 ![image](https://github.com/user-attachments/assets/840b3692-1d2d-4e79-8d35-117d9feada0f)
