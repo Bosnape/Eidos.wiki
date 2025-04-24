@@ -103,9 +103,10 @@ Se unifican marcas temporales bajo el sufijo _at (created_at, updated_at, date_j
 
 ![Screenshot 2025-04-22 234513](https://github.com/user-attachments/assets/cb05ed3e-d755-4503-afd2-06acb25573fa)
 
+![Screenshot 2025-04-22 234041](https://github.com/user-attachments/assets/79c74a51-422c-4a69-af2e-6ff8e7218856)
+
 # 3. Repository 
 [GitHub Repository](https://github.com/Bosnape/Eidos)
-
 
 # 4. Video
 
