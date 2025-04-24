@@ -59,7 +59,7 @@ The system is composed of three core components:
 | **FR** | **Function** | **FR** | **Function** | **FR** | **Function** |
 |:------:|:------------:|:------:|:------------:|:------:|:------------:|
 | **FR01** | loginBusiness | **FR02** | registerBusinessInfo and registerBusinessUser | **FR03** | registerBusinessInfo and registerBusinessUser |
-| **FR04** | addEmployee | **FR05** | | **FR06** | displayProfile |
+| **FR04** | addEmployee | **FR05** | manageAvailability | **FR06** | displayProfile |
 | **FR07** | displayProfile | **FR08** | searchBusiness | **FR09** | bookAppointment |
 | **FR10** | | **FR11** | cancelAppointment | **FR12** | |
 | **FR13** | getStatisticsSummary | **FR14** | listUserAppointments | **FR15** | | 
