@@ -166,7 +166,7 @@ Account:
 -Schedule 1–N ↔ Shift
 
 ### 5. Data Types and General Conventions
-Decimal is used for monetary values to improve precision over Double.
+-Decimal is used for monetary values to improve precision over Double.
 
 -Timestamps are unified using the _at suffix (created_at, updated_at, date_joined).
 
