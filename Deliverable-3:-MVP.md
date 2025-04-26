@@ -67,7 +67,10 @@ The system is composed of three core components:
 | **FR25** | addService | **FR26** | displayProfile | **FR27** | logoutBusiness |
 | **FR28** | manageProfile | **FR29** | listPortfolio | **FR30** | listEmployees |
 | **FR31** | generateAllCharts | **FR32** | getMonthlySummary | **FR33** | getAnnualSummary | 
-| **FR34** | registerCustomer | **FR35** | loginBusiness | **FR36** | | 
+| **FR34** | registerCustomer | **FR35** | loginBusiness | **FR36** | displayStaffCalendar | 
+| **FR37** | manageStaffAppointments | **FR38** | deleteStaffAppointment | **FR39** | createSchedule | 
+| **FR40** | editSchedule | **FR41** | deleteSchedule | **FR42** | createStaffAppointment | 
+| **FR43** | editStaffAppointment| **FR44** | listSchedule |
 
 ### Key changes
 - The component diagram now reflects only the functions related to a specific functional requirement. Meaning, showEidosHome and showContactInfo functions were removed from the Eidos component. 
