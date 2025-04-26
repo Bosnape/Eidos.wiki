@@ -14,8 +14,7 @@
 * ### What should we keep doing (best practices)?
     Divide the development of application functionalities in order of difficulty, so that what each team member must carry out for the sprint is more or less comparable to what other members have in terms of effort and time for the completion of their contributions.
     
-    Consult with other team members about ideas that arise regarding how certain functionalities or complementary elements of the project development can 
-    be carried out.
+    Consult with other team members about ideas that arise regarding how certain functionalities or complementary elements of the project development can be carried out.
 
 * ### What should we start doing (process improvements)?
     We should start defining clearly what each of us will develop on the following Sprint. This means that, we should establish some minimal criteria for the assignment of the functional requirements (different from what is present on the backlog) in order to bring about consistent results and ensure that every team member is aligned with the Sprint's objectives.
@@ -26,4 +25,16 @@
     Assigning tasks without clear criteria. A lack of defined guidelines for task distribution can lead to imbalances and misalignment with Sprint objectives. Establishing clear assignment criteria will improve organization.
 
     Making isolated decisions on functionalities. Team members should collaborate before finalizing how to develop certain features to ensure better integration and reduce rework.
+
+## Retrospective 3: 2025-04-25
+
+* ### What should we keep doing (best practices)?
+    
+
+* ### What should we start doing (process improvements)?
+    We should start talking about what each of us has developed so far or plans to develop in terms of code. This will help us avoid conflicts during merges and prevent issues like duplicate or confusing variable and function names. By clarifying responsibilities and aligning our structures early, we can keep the codebase clean and collaborative work more efficient. 
+    
+    We should start making sure we are all on the same page before moving forward.
+
+* ### What should we stop doing (process problems and bottlenecks)?
     
