@@ -1,9 +1,7 @@
 # 1. Architecture & Data 
 
 ## 1.1. Deployment Diagram
-![deliverable3 (1)](https://github.com/user-attachments/assets/8c70b63b-74f0-4049-a582-c4e2368d4b72)
-
-
+![Wireframe-Page 1](https://github.com/user-attachments/assets/e6028e95-daa8-4bf1-9e23-47c2b1449891)
 
 ## 1.2. Component Diagram 
 ![Diagrama de componentes Eidos (1)](https://github.com/user-attachments/assets/678bc0f0-c1d8-4ae0-a5e5-2855fae5d5ae)
