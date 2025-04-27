@@ -1,9 +1,5 @@
-# 1. Architecture & Data 
-
-## 1.1. Deployment Diagram
+### Deployment Diagram Updates
 ![Wireframe-Page 1](https://github.com/user-attachments/assets/e6028e95-daa8-4bf1-9e23-47c2b1449891)
-
-## Deployment Diagram Updates
 
 ### 1. OpenAI Integration
 **Cloud Service**: OpenAI  
@@ -18,8 +14,6 @@
 
 **Changes Made**:
 - Added new connection path in diagram
-- Integrated API endpoints for NLP processing
-
 ---
 
 ### 2. Database Structure Expansion
@@ -29,9 +23,7 @@
 - Support enhanced system capabilities
 
 **Changes Made**:
-- Updated schema diagram
 - Added relationships to new tables
-
 ---
 
 ### 3. Customer Application Module
@@ -44,10 +36,6 @@
 - Built with Django 4.2
 - Uses Python 3.10
 - Connected to main database
-
-**Changes Made**:
-- Added new module to architecture diagram
-- Documented API endpoints
 
 
 ## 1.2. Component Diagram 
