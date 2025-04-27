@@ -3,6 +3,40 @@
 ## 1.1. Deployment Diagram
 ![Wireframe-Page 1](https://github.com/user-attachments/assets/e6028e95-daa8-4bf1-9e23-47c2b1449891)
 
+Updates in the Deployment Diagram:
+
+New OpenAI Integration
+
+Added a direct connection between the application device and OpenAI's cloud services
+Cloud: OpenAI Integration
+Service: NLP (GPT-4 model)
+
+Protocol: HTTP REST API
+
+Changes:
+- New connection from GCP Server to OpenAI Cloud for:
+
+This integration enables:
+✓ AI-powered suggestion generation
+✓ Advanced business metrics analysis
+
+Database Structure Expansion
+
+Implemented new tables to support additional functionality
+
+These store essential data required for:
+✓ New features
+✓ Enhanced system capabilities
+
+Customer Application Module
+
+Introduced a dedicated "Customer" application component
+
+Key functionalities include:
+✓ Customer-facing interface
+✓ Appointment scheduling system
+
+
 ## 1.2. Component Diagram 
 ![Diagrama de componentes Eidos (1)](https://github.com/user-attachments/assets/678bc0f0-c1d8-4ae0-a5e5-2855fae5d5ae)
 
