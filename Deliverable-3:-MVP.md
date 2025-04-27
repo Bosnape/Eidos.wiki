@@ -193,6 +193,7 @@ Account:
 
 # 4. Video
 
+https://youtu.be/iKbTBOiuJg8?si=93brgQ2ltDk-dwAH 
 
 # 5. Project management 
 * [Project Wiki](https://github.com/Bosnape/Eidos/wiki)  
