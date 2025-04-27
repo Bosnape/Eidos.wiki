@@ -3,7 +3,7 @@
 ## 1.1. Deployment Diagram
 ![Wireframe-Page 1](https://github.com/user-attachments/assets/e6028e95-daa8-4bf1-9e23-47c2b1449891)
 
-Updates in the Deployment Diagram:
+### Updates in the Deployment Diagram:
 
 New OpenAI Integration
 
