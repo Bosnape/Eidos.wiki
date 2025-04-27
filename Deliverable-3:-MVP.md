@@ -3,38 +3,51 @@
 ## 1.1. Deployment Diagram
 ![Wireframe-Page 1](https://github.com/user-attachments/assets/e6028e95-daa8-4bf1-9e23-47c2b1449891)
 
-### Updates in the Deployment Diagram:
+## Deployment Diagram Updates
 
-New OpenAI Integration
+### 1. OpenAI Integration
+**Cloud Service**: OpenAI  
+**Components**:
+- **Model**: GPT-3.5
+- **Protocol**: HTTP REST API
+- **Connection**: Direct link from GCP Server to OpenAI Cloud
 
-Added a direct connection between the application device and OpenAI's cloud services
-Cloud: OpenAI Integration
-Service: NLP (GPT-4 model)
+**Functionality Enabled**:
+- ✅ AI-powered suggestion generation
+- ✅ Advanced business metrics analysis
 
-Protocol: HTTP REST API
+**Changes Made**:
+- Added new connection path in diagram
+- Integrated API endpoints for NLP processing
 
-Changes:
-- New connection from GCP Server to OpenAI Cloud for:
+---
 
-This integration enables:
-✓ AI-powered suggestion generation
-✓ Advanced business metrics analysis
+### 2. Database Structure Expansion
+**Database Technology**: SQLite  
+**Purpose**:
+- Store data for new features
+- Support enhanced system capabilities
 
-Database Structure Expansion
+**Changes Made**:
+- Updated schema diagram
+- Added relationships to new tables
 
-Implemented new tables to support additional functionality
+---
 
-These store essential data required for:
-✓ New features
-✓ Enhanced system capabilities
+### 3. Customer Application Module
+**Component Name**: Customer App  
+**Key Features**:
+- Customer-facing interface
+- Appointment scheduling system
 
-Customer Application Module
+**Technical Details**:
+- Built with Django 4.2
+- Uses Python 3.10
+- Connected to main database
 
-Introduced a dedicated "Customer" application component
-
-Key functionalities include:
-✓ Customer-facing interface
-✓ Appointment scheduling system
+**Changes Made**:
+- Added new module to architecture diagram
+- Documented API endpoints
 
 
 ## 1.2. Component Diagram 
