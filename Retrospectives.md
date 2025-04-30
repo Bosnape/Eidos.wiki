@@ -37,4 +37,7 @@
     We should start making sure we are all on the same page before moving forward.
 
 * ### What should we stop doing (process problems and bottlenecks)?
+    We should stop starting development independently in each developer’s branch without first having a clearly defined, shared base model that everyone will use—especially when working on features that are interconnected.
+
+    We should also stop doing full, all-at-once integrations of functionalities—trying to merge entire blocks of code at once. Instead, we could replace this approach with a more incremental integration mechanism, allowing us to catch and fix small issues one by one, rather than facing a large number of compatibility errors all at once.
     
