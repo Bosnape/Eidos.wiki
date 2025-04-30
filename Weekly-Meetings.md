@@ -264,11 +264,11 @@ details about the brand identity for Eidos.
 - What have you planned for this week? 
 
 ### Juan Jose Rodriguez
-- What work did you complete last week?
+- What work did you complete last week? I completed all my part of Deliverable #3, which includes both the delivery aspects and the data model with its respective documented changes, as well as the functional code for the requirements assigned to me for this sprint.
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? Not currently.
 
-- What have you planned for this week? 
+- What have you planned for this week? This week, I will lead the Sprint 3 Retrospective and begin planning Sprint #4 in a meeting with my team.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I finished my part in the deliverable #3 and presented with my team the advances developed in the Sprint Review.
