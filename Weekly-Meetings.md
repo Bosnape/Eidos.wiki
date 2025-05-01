@@ -257,11 +257,11 @@ details about the brand identity for Eidos.
 
 ## Weekly 11: 2025-04-25
 ### Sofia Flores
-- What work did you complete last week?
+- What work did you complete last week? I made my part of deliverable 3. The functional requirements and the deployment diagram.
 
-- Are you facing any problem or issues? 
+- Are you facing any problem or issues? Yes, I did not finish the functional requirements on time.
 
-- What have you planned for this week? 
+- What have you planned for this week? Meet with my colleagues to balance the non-functional requirements for the last sprint. do retrospective 3
 
 ### Juan Jose Rodriguez
 - What work did you complete last week? I completed all my part of Deliverable #3, which includes both the delivery aspects and the data model with its respective documented changes, as well as the functional code for the requirements assigned to me for this sprint.
