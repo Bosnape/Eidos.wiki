@@ -30,7 +30,7 @@
 
 * ### What should we keep doing (best practices)?
 
-    We must continue to perform well every sprint. We have made rapid progress in the development of our web application. We have applied the use case principle to try to avoid bugs or deadlocks in the application.
+    We should continue the steady and focused progress we've maintained during this sprint. The use of use-case-driven development helped us identify potential errors early and kept our logic aligned with the actual needs of the application. Maintaining this proactive mindset and our attention to detail during development allowed us to finalize the functional requirements effectively.
 
 * ### What should we start doing (process improvements)?
     We should start talking about what each of us has developed so far or plans to develop in terms of code. This will help us avoid conflicts during merges and prevent issues like duplicate or confusing variable and function names. By clarifying responsibilities and aligning our structures early, we can keep the codebase clean and collaborative work more efficient. 
