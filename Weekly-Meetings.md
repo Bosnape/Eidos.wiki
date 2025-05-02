@@ -255,7 +255,7 @@ details about the brand identity for Eidos.
 
 - What have you planned for this week? Develop the brand identity kit for Eidos and start working on the data analytics feature.
 
-## Weekly 11: 2025-04-25
+## Weekly 12: 2025-04-25
 ### Sofia Flores
 - What work did you complete last week? I made my part of deliverable 3. The functional requirements and the deployment diagram.
 
@@ -276,3 +276,25 @@ details about the brand identity for Eidos.
 - Are you facing any problem or issues? Not currently.
 
 - What have you planned for this week? Finish the Retrospective for Sprint 3 and start thinking about the non-functional requirements for Sprint 4 (Sprint Planning).
+
+## Weekly 13: 2025-05-01
+### Sofia Flores
+- What work did you complete last week?
+
+- Are you facing any problem or issues? 
+
+- What have you planned for this week? 
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Pablo Cabrejos
+- What work did you complete last week? I started improving the design of the website as part of the Sprint 4.
+
+- Are you facing any problem or issues? Not currently.
+
+- What have you planned for this week? Carry out the Sprint Planning of the NFRs with my teammates.
