@@ -298,3 +298,25 @@ details about the brand identity for Eidos.
 - Are you facing any problem or issues? Not currently.
 
 - What have you planned for this week? Carry out the Sprint Planning of the NFRs with my teammates.
+
+## Weekly 14: 2025-05-09
+### Sofia Flores
+- What work did you complete last week?
+
+- Are you facing any problem or issues? 
+
+- What have you planned for this week? 
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Pablo Cabrejos
+- What work did you complete last week? I finished my part of the Sprint 4 and, also, I finished workshop #4 (deployment of a web app using AWS).
+
+- Are you facing any problem or issues? Not currently.
+
+- What have you planned for this week? Develop deliverable #4 and carry out the deployment of the Eidos web app.
