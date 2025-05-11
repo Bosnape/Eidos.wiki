@@ -286,11 +286,11 @@ details about the brand identity for Eidos.
 - What have you planned for this week? 
 
 ### Juan Jose Rodriguez
-- What work did you complete last week?
+- What work did you complete last week? Last week I completed the third delivery of the project, and together with my team, we developed the Sprint 3 retrospective. We also planned the final Sprint of the project.
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? I haven't had any problems in the last few days.
 
-- What have you planned for this week? 
+- What have you planned for this week? This week I plan to begin developing the requirements for the next sprint.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I started improving the design of the website as part of the Sprint 4.
@@ -308,11 +308,11 @@ details about the brand identity for Eidos.
 - What have you planned for this week? 
 
 ### Juan Jose Rodriguez
-- What work did you complete last week?
+- What work did you complete last week? I started researching how to implement the requirements for Sprint #4 and how best to develop them to achieve good UX/UI results.
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? So far I have not encountered any complications in the Sprint 4 process.
 
-- What have you planned for this week? 
+- What have you planned for this week? This week I plan to finish developing the non-functional requirements and/or quality improvements I have planned for this sprint.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I finished my part of the Sprint 4 and, also, I finished workshop #4 (deployment of a web app using AWS).
