@@ -320,3 +320,25 @@ details about the brand identity for Eidos.
 - Are you facing any problem or issues? Not currently.
 
 - What have you planned for this week? Develop deliverable #4 and carry out the deployment of the Eidos web app.
+
+## Weekly 15: 2025-05-16
+### Sofia Flores
+- What work did you complete last week?
+
+- Are you facing any problem or issues? 
+
+- What have you planned for this week? 
+
+### Juan Jose Rodriguez
+- What work did you complete last week?
+
+- Are you facing any problem or issues?
+
+- What have you planned for this week? 
+
+### Pablo Cabrejos
+- What work did you complete last week? I finished Sprint Review #4 and Retrospective #4.
+
+- Are you facing any problem or issues? Not currently.
+
+- What have you planned for this week? I have planned to work on deliverable #4.
