@@ -29,7 +29,6 @@
 ## Retrospective 3: 2025-04-25
 
 * ### What should we keep doing (best practices)?
-
     We must continue to perform well every sprint. We have made rapid progress in the development of our web application. We have applied the use case principle to try to avoid bugs or deadlocks in the application.
 
 * ### What should we start doing (process improvements)?
@@ -41,4 +40,15 @@
     We should stop starting development independently in each developer’s branch without first having a clearly defined, shared base model that everyone will use—especially when working on features that are interconnected.
 
     We should also stop doing full, all-at-once integrations of functionalities—trying to merge entire blocks of code at once. Instead, we could replace this approach with a more incremental integration mechanism, allowing us to catch and fix small issues one by one, rather than facing a large number of compatibility errors all at once.
+
+## Retrospective 4: 2025-05-16
+
+* ### What should we keep doing (best practices)?
+    We should keep putting users at the center of our process, since getting early feedback has helped us shape features that truly solve real problems and stay focused on what matters most. Just as important, we should keep working closely as a team. On every decision, open communication and shared goals have made it easier to move forward together.
+
+* ### What should we start doing (process improvements)?
+    
+
+* ### What should we stop doing (process problems and bottlenecks)?
+    
     
