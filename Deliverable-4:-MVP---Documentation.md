@@ -13,7 +13,19 @@
 
 
 ## 2.2. Implementation View
+![Diagrama de componentes Eidos F](https://github.com/user-attachments/assets/ceb22d23-49c8-44e2-9361-b91fd90127b5)
 
+Note: In general, there are no new or removed functions compared to the diagram from deliverable #3. This is because, in this sprint (Sprint #4), we focused on usability requirements. 
+
+As there were not many changes, refer to [deliverable #3](https://github.com/Bosnape/Eidos/wiki/Deliverable-3%3A-MVP) for more information.
+
+### Key changes
+- The login and logout functions are now named loginView and logoutView, respectively. For reference, these functions were called loginBusiness and logoutBusiness in deliverable #3.
+- The loginView and logoutView functions have been moved to the eidos component.
+- Arrows indicating dependency on the login function (loginView) have been removed from the diagram.
+
+For clarity, here is a list of functions that require user authentication (i.e., depend on loginView):  
+bookAppointment, cancelAppointment, listUserAppointments, deleteSchedule, manageAvailability, getAnnualSummary, createSchedule, listSchedules, editSchedule, generateAllCharts, displayStaffCalendar, manageAppointments, deleteStaffAppointment, getMonthlySummary, getStatisticsSummary, manageStaffAppointments, editStaffAppointment, createStaffAppointment, deleteService, editService, addService, listPortfolio, addPortfolio, logoutView, listEmployees, addEmployee, manageProfile, updateSocialMedia, provideDashboardSection, and dashboardServicesView.
 
 ## 2.3. Data Model
 
