@@ -17,7 +17,7 @@
 
 Note: In general, there are no new or removed functions compared to the diagram from deliverable #3. This is because, in this sprint (Sprint #4), we focused on usability requirements. 
 
-As there were not many changes, refer to [deliverable #3](https://github.com/Bosnape/Eidos/wiki/Deliverable-3%3A-MVP) for more information.
+As there were not many changes, see [deliverable #3](https://github.com/Bosnape/Eidos/wiki/Deliverable-3%3A-MVP) for more information.
 
 ### Key changes
 - The login and logout functions are now named loginView and logoutView, respectively. For reference, these functions were called loginBusiness and logoutBusiness in deliverable #3.
