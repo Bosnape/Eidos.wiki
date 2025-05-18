@@ -57,8 +57,7 @@ bookAppointment, cancelAppointment, listUserAppointments, deleteSchedule, manage
 
 
 # 6. Project management
-* [Project Wiki](https://github.com/Bosnape/Eidos/wiki)  
-
 * [Project Backlog](https://github.com/users/Bosnape/projects/3/views/2)
-
+* [Weekly Meetings](https://github.com/Bosnape/Eidos/wiki/Weekly-Meetings)
+* [Retrospectives](https://github.com/Bosnape/Eidos/wiki/Retrospectives)
 
