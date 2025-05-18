@@ -28,7 +28,7 @@ For clarity, here is a list of functions that require user authentication (i.e.,
 bookAppointment, cancelAppointment, listUserAppointments, deleteSchedule, manageAvailability, getAnnualSummary, createSchedule, listSchedules, editSchedule, generateAllCharts, displayStaffCalendar, manageAppointments, deleteStaffAppointment, getMonthlySummary, getStatisticsSummary, manageStaffAppointments, editStaffAppointment, createStaffAppointment, deleteService, editService, addService, listPortfolio, addPortfolio, logoutView, listEmployees, addEmployee, manageProfile, updateSocialMedia, provideDashboardSection, and dashboardServicesView.
 
 ## 2.3. Data Model
-
+![image](https://github.com/user-attachments/assets/840b3692-1d2d-4e79-8d35-117d9feada0f)
 
 # 3. Usability analysis
 
