@@ -330,11 +330,11 @@ details about the brand identity for Eidos.
 - What have you planned for this week? 
 
 ### Juan Jose Rodriguez
-- What work did you complete last week?
+- What work did you complete last week? Last week I completed my features, which were more of an improvement to the user experience and product quality based on the requirements I had previously developed.
 
-- Are you facing any problem or issues?
+- Are you facing any problem or issues? No, I haven't had any significant problems in the last week.
 
-- What have you planned for this week? 
+- What have you planned for this week? Complete all relevant documentation to finalize the development process of this project with respect to the object of integrative project 1.
 
 ### Pablo Cabrejos
 - What work did you complete last week? I finished Sprint Review #4 and Retrospective #4.
