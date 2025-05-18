@@ -12,6 +12,42 @@
 ## 2.1. Deployment View
 ![image](https://github.com/user-attachments/assets/99fbf11b-ca35-4a87-840a-6bed4b5a1631)
 
+### 1. OpenAI Integration
+**Cloud Service**: OpenAI  
+**Components**:
+- **Model**: GPT-3.5
+- **Protocol**: HTTP REST API
+- **Connection**: Direct link from GCP Server to OpenAI Cloud
+
+**Functionality Enabled**:
+- ✅ AI-powered suggestion generation
+- ✅ Advanced business metrics analysis
+
+**Changes Made**:
+- Added new connection path in diagram
+---
+
+### 2. Database Structure Expansion
+**Database Technology**: SQLite  
+**Purpose**:
+- Store data for new features
+- Support enhanced system capabilities
+
+**Changes Made**:
+- Added relationships to new tables
+---
+
+### 3. Customer Application Module
+**Component Name**: Customer App  
+**Key Features**:
+- Customer-facing interface
+- Appointment scheduling system
+
+**Technical Details**:
+- Built with Django 4.2
+- Uses Python 3.10
+- Connected to main database
+
 
 ## 2.2. Implementation View
 ![Diagrama de componentes Eidos F](https://github.com/user-attachments/assets/ceb22d23-49c8-44e2-9361-b91fd90127b5)
