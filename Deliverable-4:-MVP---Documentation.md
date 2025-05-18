@@ -12,10 +12,10 @@
 ## 2.1. Deployment View
 ![image](https://github.com/user-attachments/assets/99fbf11b-ca35-4a87-840a-6bed4b5a1631)
 
-####Deployment Diagram Update
+#### Deployment Diagram Update
 No modifications were made to the deployment diagram during this sprint, as the team focused exclusively on refining non-functional requirements. The architecture remains consistent with the prior iteration, ensuring stability while enhancing underlying system performance.
 
-###Recap of Previous Sprint's Changes
+### Recap of Previous Sprint's Changes
 
 ### 1. OpenAI Integration
 **Cloud Service**: OpenAI  
