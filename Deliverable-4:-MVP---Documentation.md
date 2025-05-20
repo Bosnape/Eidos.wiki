@@ -25,8 +25,8 @@ No modifications were made to the deployment diagram during this sprint, as the 
 - **Connection**: Direct link from GCP Server to OpenAI Cloud
 
 **Functionality Enabled**:
-- ✅ AI-powered suggestion generation
-- ✅ Advanced business metrics analysis
+-  AI-powered suggestion generation
+-  Advanced business metrics analysis
 
 **Changes Made**:
 - Added new connection path in diagram
