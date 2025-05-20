@@ -31,20 +31,21 @@
 | **FR27** | if the business manager is logged in, then the web application shall provide the business manager with the ability to log out of their account securely. | Yes | 2 |
 | **FR28** | If the business manager is logged in, then the Eidos application should provide the business manager with the ability to edit business profile information, including business name, email, phone number, address, logo, and description. | Yes | 2 |
 | **FR29** | The Eidos application could provide businesses with the ability to list images of previous work. | Yes | 2 |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
-| **FR30** |  |  |  |
+| **FR30** | The system could provide businesses with the ability to list their staff profiles. | Yes | 2 |
+| **FR31** | The Eidos application could provide daily, monthly, and annual performance charts to help businesses visualize key operational metrics over time. Daily charts include: appointments by time slot and new versus repeat customers, focused on today’s data. Monthly charts include: revenue per day, appointments per day, top services, staff performance by revenue, new versus repeat customers, average daily satisfaction, and daily no-show rates. Annual charts include: monthly revenue trends, most booked services, staff leaderboard by revenue, new versus repeat customers, monthly no-show rates, and average monthly ratings. | Yes | 3 |
+| **FR32** | The Eidos application could provide AI-powered monthly insights by generating a performance overview and highlighting key trends. This includes a comparative analysis of the current month's business performance against the previous month, identifying growth patterns, declines, and notable changes in key metrics. | Yes | 3 |
+| **FR33** | The Eidos application could provide AI-powered annual insights by generating a detailed month-by-month analysis and a year-to-date summary. This includes trend highlights in appointments, revenue, client activity, and customer satisfaction. It identifies top and low-performing months and offers actionable recommendations to guide business growth. | Yes | 3 |
+| **FR34** | The Eidos application should provide new users with the ability to register as customers by entering required information such as name, email, password, and ID. Upon successful registration, the user should be able to log in and access features intended for customers. | Yes | 3 |
+| **FR35** | The Eidos application should provide registered customers with the ability to securely log in using their email and password. After authentication, the application should redirect the user to their customer dashboard, allowing access to personalized features. | Yes | 3 |
+| **FR36** | Businesses may view the weekly calendar availability of their employees | Yes | 3 |
+| **FR37** | Businesses can view a list of scheduled appointments of their business | Yes | 3 |
+| **FR38** | Business may delete the appointment from their dashbobard | Yes | 3 |
+| **FR39** | Business can create an schedule of their employees availability | Yes | 3 |
+| **FR40** | Business can edit the schedule of their employees availability | Yes | 3 |
+| **FR41** | Business can delete an schedule of their employees availability. | Yes | 3 |
+| **FR42** | Allow to register a new appointment between a customer and an employee, specifying the service, date, start time and duration. | Yes | 3 |
+| **FR43** | Allow to edit an existing appointment, modifying attributes such as date, time and duration | Yes | 3 |
+| **FR44** | Allow to list all work schedules registered in the system | Yes | 3 |
 
 # 2. System design
 
