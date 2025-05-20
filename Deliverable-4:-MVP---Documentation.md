@@ -112,7 +112,7 @@ bookAppointment, cancelAppointment, listUserAppointments, deleteSchedule, manage
 ## 2.3. Data Model
 ![image](https://github.com/user-attachments/assets/840b3692-1d2d-4e79-8d35-117d9feada0f)
 
-*-* The data model has not undergone any changes during the current sprint. All models representing the database tables have remained the same as in the previous sprint, since the current sprint has primarily focused on non-functional requirements, usability, and related aspects. Therefore, the model has been preserved as is, and the relationships between the tables remain unchanged.
+*-* The data model has not undergone any changes during the current sprint. All models representing the database tables have remained the same as in the previous sprint, since the current sprint has primarily focused on non-functional requirements, usability, and related aspects. Therefore, the model has been preserved as it is, and the relationships between the tables remain unchanged.
 
 # 3. Usability analysis
 
