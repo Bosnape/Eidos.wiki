@@ -37,15 +37,15 @@
 | **FR33** | The Eidos application could provide AI-powered annual insights by generating a detailed month-by-month analysis and a year-to-date summary. This includes trend highlights in appointments, revenue, client activity, and customer satisfaction. It identifies top and low-performing months and offers actionable recommendations to guide business growth. | Yes | 3 |
 | **FR34** | The Eidos application should provide new users with the ability to register as customers by entering required information such as name, email, password, and ID. Upon successful registration, the user should be able to log in and access features intended for customers. | Yes | 3 |
 | **FR35** | The Eidos application should provide registered customers with the ability to securely log in using their email and password. After authentication, the application should redirect the user to their customer dashboard, allowing access to personalized features. | Yes | 3 |
-| **FR36** | Businesses may view the weekly calendar availability of their employees | Yes | 3 |
-| **FR37** | Businesses can view a list of scheduled appointments of their business | Yes | 3 |
-| **FR38** | Business may delete the appointment from their dashbobard | Yes | 3 |
-| **FR39** | Business can create an schedule of their employees availability | Yes | 3 |
-| **FR40** | Business can edit the schedule of their employees availability | Yes | 3 |
-| **FR41** | Business can delete an schedule of their employees availability. | Yes | 3 |
-| **FR42** | Allow to register a new appointment between a customer and an employee, specifying the service, date, start time and duration. | Yes | 3 |
-| **FR43** | Allow to edit an existing appointment, modifying attributes such as date, time and duration | Yes | 3 |
-| **FR44** | Allow to list all work schedules registered in the system | Yes | 3 |
+| **FR36** | The web application shall provide businesses with the ability to view the weekly availability calendar of their employees in a visual, user-friendly format. | Yes | 3 |
+| **FR37** | The web application shall allow businesses to access a view displaying all scheduled appointments related to their business, organized chronologically and with key appointment details. | Yes | 3 |
+| **FR38** | The web application shall enable businesses to delete specific appointments directly from their dashboard, removing them from both the business and customer schedules. | Yes | 3 |
+| **FR39** | The web application shall allow businesses to create availability schedules for their employees by specifying working days, time slots, and any recurring patterns. | Yes | 3 |
+| **FR40** | The web application shall allow businesses to modify an existing employee’s availability schedule, including adjustments to time slots or days of the week. | Yes | 3 |
+| **FR41** | The web application shall allow businesses to delete an existing availability schedule associated with an employee, removing their availability from the calendar. | Yes | 3 |
+| **FR42** | The web application shall allow businesses to register a new appointment between a customer and an employee by specifying the service, date, start time, and duration. | Yes | 3 |
+| **FR43** | The web application shall allow businesses to edit an existing staff appointment by modifying attributes such as the date, start time, duration, or assigned employee. | Yes | 3 |
+| **FR44** | The web application shall provide businesses with the ability to view a complete list of all employee schedules registered in the system, including their availability details. | Yes | 3 |
 
 # 2. System design
 
