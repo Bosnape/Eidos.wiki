@@ -2,22 +2,40 @@
 
 | **Requirement identifier** | **Requirement description** | **Developed (Yes / No)** | **Sprint** |
 |:--------------------:|------------------|:------------------:|:------:|
-| **FR01** | The web application shall provide business managers with the ability to securely log into their account using registered credentials (email and password). |  |  |
-| **FR02** | The web application shall provide users with the ability to securely create an account. |  |  |
-| **FR03** | The Eidos application shall provide the business manager(s) with the ability to manage their dedicated webpage, which will be provided upon successful registration. |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
-| **FR03** |  |  |  |
+| **FR01** | The web application shall provide business managers with the ability to securely log into their account using registered credentials (email and password). | Yes | 2 |
+| **FR02** | The web application shall provide users with the ability to securely create an account. | Yes | 1 |
+| **FR03** | The Eidos application shall provide the business manager(s) with the ability to manage their dedicated webpage, which will be provided upon successful registration. | Yes | 1 |
+| **FR04** | The system should provide businesses with the ability to create staff profiles containing names, photo, job description and phone | Yes | 2 |
+| **FR05** | Business can set an status of their employees availability in the event of medical incapacity or a medical condition. | Yes | 3 |
+| **FR06** | The Eidos application shall provide users with a view to discover the available services of a business, displaying their reference image, name, pricing, and details about their content. | Yes | 2 |
+| **FR07** | The Eidos application shall provide businesses with the ability to display contact information, including address, phone number, and email, with the option to add more fields. | Yes | 1 |
+| **FR08** | The web application shall provide users with the ability to search for services, products, and businesses by keyword. | Yes | 1 |
+| **FR09** | If the user is logged in, then the Eidos application shall provide the registered user with the ability to book service appointments. | Yes | 3 |
+| **FR10** | The web application should feature a calendar interface displaying available date and time slots for users to schedule appointments. | No |  |
+| **FR11** | If the user is logged in, then the Eidos application shall provide the user with the ability to cancel existing appointments. | Yes | 3 |
+| **FR12** | After an appointment is successfully scheduled, the system should automatically send to the user a confirmation email. | No |  |
+| **FR13** | The Eidos application could provide daily, monthly, and annual summaries of key business metrics, including the number of appointments, new clients, average customer rating, and total revenue. | Yes | 3 |
+| **FR14** | The web application should provide users with the ability to view past service bookings. | Yes | 3 |
+| **FR15** | After completing a service, the Eidos application should provide customers with the ability to rate their experience using a predefined rating system, such as a star rating or numerical scale. | No |  |
+| **FR16** | The Eidos application could provide businesses with the ability to create and distribute digital coupons for promotional offers. | No |  |
+| **FR17** | During the booking process, the Eidos application could provide customers with the ability to apply digital coupons. | No |  |
+| **FR18** | The web application could display additional information about the business (story, values, team details, among others) on its public profile page. | Yes | 2 |
+| **FR19** | The web application should provide businesses with the ability to link their profiles to social platforms like Instagram and Facebook. | Yes | 2 |
+| **FR20** | If the appointment date is approaching, then the Eidos application should automatically send to the user an email as a form of reminder. | No |  |
+| **FR21** | The Eidos application could provide businesses with the ability to add images of previous work. | Yes | 2 |
+| **FR22** | The Eidos application shall provide businesses with an administrative view that enables them to manage their service catalog. | Yes | 2 |
+| **FR23** | The Eidos application shall provide businesses with the ability to modify existing services, allowing them to update the reference image, name, pricing, and details about their content. | Yes | 2 |
+| **FR24** | The Eidos application shall provide businesses with the ability to remove services from their catalog, ensuring that deleted services are no longer visible or accessible to users. | Yes | 2 |
+| **FR25** | The Eidos application shall provide businesses with the ability to add services, allowing them to input a reference image, name, pricing, and details about their content. | Yes | 2 |
+| **FR26** | The web application shall provide users with the ability to view and access a business’s social media links from its profile page, allowing redirection to external platforms. | Yes | 2 |
+| **FR27** | if the business manager is logged in, then the web application shall provide the business manager with the ability to log out of their account securely. | Yes | 2 |
+| **FR28** | If the business manager is logged in, then the Eidos application should provide the business manager with the ability to edit business profile information, including business name, email, phone number, address, logo, and description. | Yes | 2 |
+| **FR29** | The Eidos application could provide businesses with the ability to list images of previous work. | Yes | 2 |
+| **FR30** |  |  |  |
+| **FR30** |  |  |  |
+| **FR30** |  |  |  |
+| **FR30** |  |  |  |
+| **FR30** |  |  |  |
 
 # 2. System design
 
