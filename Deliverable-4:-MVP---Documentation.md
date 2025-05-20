@@ -2,10 +2,18 @@
 
 | **Requirement identifier** | **Requirement description** | **Developed (Yes / No)** | **Sprint** |
 |:--------------------:|------------------|:------------------:|:------:|
-| **FR01** |  |  |  |
-| **FR02** |  |  |  |
+| **FR01** | The web application shall provide business managers with the ability to securely log into their account using registered credentials (email and password). |  |  |
+| **FR02** | The web application shall provide users with the ability to securely create an account. |  |  |
+| **FR03** | The Eidos application shall provide the business manager(s) with the ability to manage their dedicated webpage, which will be provided upon successful registration. |  |  |
 | **FR03** |  |  |  |
-
+| **FR03** |  |  |  |
+| **FR03** |  |  |  |
+| **FR03** |  |  |  |
+| **FR03** |  |  |  |
+| **FR03** |  |  |  |
+| **FR03** |  |  |  |
+| **FR03** |  |  |  |
+| **FR03** |  |  |  |
 
 # 2. System design
 
